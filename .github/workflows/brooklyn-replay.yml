@@ -1,0 +1,50 @@
+name: Brooklyn replay
+
+on:
+  push:
+    paths:
+      - '.github/workflows/brooklyn-replay.yml'
+      - '.gitattributes'
+      - 'brooklyn_*.py'
+      - 'prepare_brooklyn_2024_turnover.py'
+      - 'run_brooklyn_*.py'
+      - 'verify_brooklyn_2024.py'
+      - 'tests/test_brooklyn_*.py'
+      - 'nyc_data/brooklyn_2024/**'
+  pull_request:
+    paths:
+      - '.github/workflows/brooklyn-replay.yml'
+      - '.gitattributes'
+      - 'brooklyn_*.py'
+      - 'prepare_brooklyn_2024_turnover.py'
+      - 'run_brooklyn_*.py'
+      - 'verify_brooklyn_2024.py'
+      - 'tests/test_brooklyn_*.py'
+      - 'nyc_data/brooklyn_2024/**'
+
+permissions:
+  contents: read
+
+jobs:
+  replay:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: windows-latest
+            python: '3.10'
+          - os: ubuntu-latest
+            python: '3.12'
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Check the Brooklyn model
+        run: python -m unittest discover -s tests -p "test_brooklyn_*.py"
+      - name: Reproduce and verify the archived comparisons
+        run: python run_brooklyn_suite.py --output-dir "outputs/CI replay" --workers 2

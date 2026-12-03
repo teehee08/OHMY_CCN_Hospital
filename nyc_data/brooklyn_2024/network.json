@@ -1,0 +1,375 @@
+{
+  "hospitals": [
+    {
+      "id": "001305",
+      "name": "MAIMONIDES MEDICAL CENTER",
+      "candidate_snf_ids": [
+        "335470",
+        "335104",
+        "335523",
+        "335328",
+        "335245",
+        "335558",
+        "335648",
+        "335710",
+        "335560",
+        "335545"
+      ]
+    },
+    {
+      "id": "001304",
+      "name": "NYU LANGONE HOSPITAL-BROOKLYN",
+      "candidate_snf_ids": [
+        "335470",
+        "335523",
+        "335104",
+        "335710",
+        "335328",
+        "335558",
+        "335245",
+        "335174",
+        "335847",
+        "335648"
+      ]
+    },
+    {
+      "id": "001306",
+      "name": "NEWYORK-PRESBYTERIAN BROOKLYN METHODIST HOSPITAL",
+      "candidate_snf_ids": [
+        "335625",
+        "335163",
+        "335131",
+        "335847",
+        "335245",
+        "335560",
+        "335174",
+        "335516",
+        "335328",
+        "335538"
+      ]
+    },
+    {
+      "id": "001294",
+      "name": "SOUTH BROOKLYN HEALTH",
+      "candidate_snf_ids": [
+        "335288",
+        "335653",
+        "335290",
+        "335411",
+        "335656",
+        "335748",
+        "335545",
+        "335513",
+        "335677",
+        "335558"
+      ]
+    },
+    {
+      "id": "001286",
+      "name": "BROOKDALE HOSPITAL MEDICAL CENTER",
+      "candidate_snf_ids": [
+        "335381",
+        "335720",
+        "335673",
+        "335537",
+        "335178",
+        "335805",
+        "335125",
+        "335703",
+        "335609",
+        "335811"
+      ]
+    },
+    {
+      "id": "001293",
+      "name": "MAIMONIDES MIDWOOD COMMUNITY HOSPITAL",
+      "candidate_snf_ids": [
+        "335290",
+        "335648",
+        "335677",
+        "335328",
+        "335288",
+        "335653",
+        "335104",
+        "335245",
+        "335560",
+        "335656"
+      ]
+    },
+    {
+      "id": "001301",
+      "name": "KINGS COUNTY HOSPITAL CENTER",
+      "candidate_snf_ids": [
+        "335805",
+        "335537",
+        "335560",
+        "335609",
+        "335245",
+        "335648",
+        "335178",
+        "335381",
+        "335625",
+        "335070"
+      ]
+    },
+    {
+      "id": "001324",
+      "name": "MOUNT SINAI BROOKLYN",
+      "candidate_snf_ids": [
+        "335290",
+        "335648",
+        "335328",
+        "335677",
+        "335560",
+        "335245",
+        "335104",
+        "335653",
+        "335288",
+        "335673"
+      ]
+    },
+    {
+      "id": "001288",
+      "name": "BROOKLYN HOSPITAL CENTER - DOWNTOWN CAMPUS",
+      "candidate_snf_ids": [
+        "335516",
+        "335163",
+        "335131",
+        "335847",
+        "335174",
+        "335626",
+        "335625",
+        "335538",
+        "335609",
+        "335826"
+      ]
+    },
+    {
+      "id": "001320",
+      "name": "UNIVERSITY HOSPITAL OF BROOKLYN",
+      "candidate_snf_ids": [
+        "335805",
+        "335560",
+        "335537",
+        "335648",
+        "335245",
+        "335609",
+        "335381",
+        "335625",
+        "335178",
+        "335328"
+      ]
+    },
+    {
+      "id": "001309",
+      "name": "INTERFAITH MEDICAL CENTER",
+      "candidate_snf_ids": [
+        "335609",
+        "335070",
+        "335538",
+        "335178",
+        "335625",
+        "335805",
+        "335537",
+        "335826",
+        "335131",
+        "335626"
+      ]
+    },
+    {
+      "id": "001318",
+      "name": "WYCKOFF HEIGHTS MEDICAL CENTER",
+      "candidate_snf_ids": [
+        "335826",
+        "335070",
+        "335538",
+        "335626",
+        "335703",
+        "335178",
+        "335609",
+        "335625",
+        "335131",
+        "335163"
+      ]
+    },
+    {
+      "id": "001692",
+      "name": "WOODHULL MEDICAL & MENTAL HEALTH CENTER",
+      "candidate_snf_ids": [
+        "335826",
+        "335626",
+        "335538",
+        "335070",
+        "335131",
+        "335625",
+        "335163",
+        "335516",
+        "335609",
+        "335178"
+      ]
+    }
+  ],
+  "snfs": [
+    {
+      "id": "335070",
+      "name": "Brooklyn Gardens Nursing & Rehabilitation Center"
+    },
+    {
+      "id": "335104",
+      "name": "The Heritage Rehabilitation and Health Care Center"
+    },
+    {
+      "id": "335125",
+      "name": "Spring Creek Rehabilitation & Nursing Care Center"
+    },
+    {
+      "id": "335131",
+      "name": "New Carlton Rehab and Nursing Center, LLC"
+    },
+    {
+      "id": "335163",
+      "name": "Oxford Nursing Home"
+    },
+    {
+      "id": "335174",
+      "name": "Cobble Hill Health Center Inc"
+    },
+    {
+      "id": "335178",
+      "name": "Brooklyn Center for Rehabilitation and Residential"
+    },
+    {
+      "id": "335245",
+      "name": "Caton Park Rehabilitation and Nursing Center, LLC"
+    },
+    {
+      "id": "335288",
+      "name": "Shore View Nursing  & Rehabilitation Center"
+    },
+    {
+      "id": "335290",
+      "name": "The Chateau At Brooklyn Rehabilitation and Nursing"
+    },
+    {
+      "id": "335328",
+      "name": "Palm Gardens Center for Nursing and Rehabilitation"
+    },
+    {
+      "id": "335381",
+      "name": "Schulman and Schachne Institute for Nursing and Re"
+    },
+    {
+      "id": "335411",
+      "name": "Sea Crest Nursing And Rehabilitation Center"
+    },
+    {
+      "id": "335470",
+      "name": "Boro Park Center for Rehabilitation and Healthcare"
+    },
+    {
+      "id": "335513",
+      "name": "Seagate Rehabilitation And Nursing Center"
+    },
+    {
+      "id": "335516",
+      "name": "The Phoenix Rehabilitation and Nursing Center"
+    },
+    {
+      "id": "335523",
+      "name": "Norwegian Christian Home And Health Center"
+    },
+    {
+      "id": "335537",
+      "name": "Rutland Nursing Home, Inc"
+    },
+    {
+      "id": "335538",
+      "name": "Concord Nursing and Rehabilitation Center"
+    },
+    {
+      "id": "335545",
+      "name": "King David Center for Nursing And Rehabilitation"
+    },
+    {
+      "id": "335558",
+      "name": "Bensonhurst Center For Rehabilitation & Healthcare"
+    },
+    {
+      "id": "335560",
+      "name": "The Monarch at Brooklyn Rehabilitation and Nursing"
+    },
+    {
+      "id": "335604",
+      "name": "Brooklyn United Methodist Church Home"
+    },
+    {
+      "id": "335609",
+      "name": "Crown Heights Center for Nursing and Rehabilitatio"
+    },
+    {
+      "id": "335625",
+      "name": "Downtown Brooklyn Nursing & Rehabilitation Center"
+    },
+    {
+      "id": "335626",
+      "name": "Bedford Center for Nursing and Rehabilitation"
+    },
+    {
+      "id": "335637",
+      "name": "Brooklyn-Queens Nursing Home"
+    },
+    {
+      "id": "335648",
+      "name": "Ditmas Park Care Center"
+    },
+    {
+      "id": "335653",
+      "name": "Menorah Home & Hospital For Aged & Infirm"
+    },
+    {
+      "id": "335656",
+      "name": "Haym Solomon Home for the Aged"
+    },
+    {
+      "id": "335673",
+      "name": "Four Seasons Nursing and Rehabilitation Center"
+    },
+    {
+      "id": "335677",
+      "name": "Sheepshead Nursing & Rehabilitation Center"
+    },
+    {
+      "id": "335703",
+      "name": "Bushwick Center for Rehabilitation and Health Care"
+    },
+    {
+      "id": "335710",
+      "name": "Hamilton Park Nursing and Rehabilitation Center"
+    },
+    {
+      "id": "335720",
+      "name": "Atrium Center for Rehabilitation and Nursing"
+    },
+    {
+      "id": "335748",
+      "name": "Saints Joachim & Anne Nursing and Rehabilitation C"
+    },
+    {
+      "id": "335805",
+      "name": "Dr Susan Smith Mckinney Nursing and Rehabilitation"
+    },
+    {
+      "id": "335811",
+      "name": "Linden Center For Nursing And Rehabilitation"
+    },
+    {
+      "id": "335826",
+      "name": "Buena Vida Rehab and Nursing Center"
+    },
+    {
+      "id": "335847",
+      "name": "Hopkins Center for Rehabilitation and Healthcare"
+    }
+  ],
+  "candidate_basis": "Recorded distance-ranked nearest-ten choices for the Brooklyn experiment."
+}

@@ -1,0 +1,989 @@
+{
+  "hospitals": [
+    {
+      "hospital_id": "001305",
+      "name": "MAIMONIDES MEDICAL CENTER",
+      "annual_all_discharges": 32485,
+      "annual_to_snf": 3794
+    },
+    {
+      "hospital_id": "001304",
+      "name": "NYU LANGONE HOSPITAL-BROOKLYN",
+      "annual_all_discharges": 30163,
+      "annual_to_snf": 2893
+    },
+    {
+      "hospital_id": "001306",
+      "name": "NEWYORK-PRESBYTERIAN BROOKLYN METHODIST HOSPITAL",
+      "annual_all_discharges": 28861,
+      "annual_to_snf": 2472
+    },
+    {
+      "hospital_id": "001294",
+      "name": "SOUTH BROOKLYN HEALTH",
+      "annual_all_discharges": 14117,
+      "annual_to_snf": 1743
+    },
+    {
+      "hospital_id": "001286",
+      "name": "BROOKDALE HOSPITAL MEDICAL CENTER",
+      "annual_all_discharges": 15082,
+      "annual_to_snf": 1742
+    },
+    {
+      "hospital_id": "001293",
+      "name": "MAIMONIDES MIDWOOD COMMUNITY HOSPITAL",
+      "annual_all_discharges": 6018,
+      "annual_to_snf": 1520
+    },
+    {
+      "hospital_id": "001301",
+      "name": "KINGS COUNTY HOSPITAL CENTER",
+      "annual_all_discharges": 18925,
+      "annual_to_snf": 1494
+    },
+    {
+      "hospital_id": "001324",
+      "name": "MOUNT SINAI BROOKLYN",
+      "annual_all_discharges": 9464,
+      "annual_to_snf": 1408
+    },
+    {
+      "hospital_id": "001288",
+      "name": "BROOKLYN HOSPITAL CENTER - DOWNTOWN CAMPUS",
+      "annual_all_discharges": 11354,
+      "annual_to_snf": 1089
+    },
+    {
+      "hospital_id": "001320",
+      "name": "UNIVERSITY HOSPITAL OF BROOKLYN",
+      "annual_all_discharges": 7271,
+      "annual_to_snf": 613
+    },
+    {
+      "hospital_id": "001309",
+      "name": "INTERFAITH MEDICAL CENTER",
+      "annual_all_discharges": 5459,
+      "annual_to_snf": 549
+    },
+    {
+      "hospital_id": "001318",
+      "name": "WYCKOFF HEIGHTS MEDICAL CENTER",
+      "annual_all_discharges": 11709,
+      "annual_to_snf": 536
+    },
+    {
+      "hospital_id": "001692",
+      "name": "WOODHULL MEDICAL & MENTAL HEALTH CENTER",
+      "annual_all_discharges": 9270,
+      "annual_to_snf": 397
+    }
+  ],
+  "snfs": [
+    {
+      "snf_id": "335070",
+      "name": "Brooklyn Gardens Nursing & Rehabilitation Center",
+      "certified_beds": 240,
+      "hcris_admissions_2024": null,
+      "hcris_discharges_2024": null,
+      "hcris_occupied_days_2024": 83447,
+      "hcris_available_days_2024": 87840,
+      "hcris_snf_available_days_2024": 87840,
+      "hcris_snf_beds_2024": 240,
+      "hcris_report_period": [
+        "01/01/2024",
+        "12/31/2024"
+      ],
+      "hcris_turnover_gap": "calendar_cost_report_turnover_fields_blank",
+      "hcris_reported_snf_mean_los_days_2024": null,
+      "pac_stays_fy2024": 153,
+      "pac_covered_days_fy2024": 6612,
+      "pac_covered_days_per_stay_fy2024": 43.21568627450981
+    },
+    {
+      "snf_id": "335104",
+      "name": "The Heritage Rehabilitation and Health Care Center",
+      "certified_beds": 79,
+      "hcris_admissions_2024": 186,
+      "hcris_discharges_2024": 171,
+      "hcris_occupied_days_2024": 26398,
+      "hcris_available_days_2024": 28914,
+      "hcris_snf_available_days_2024": 28914,
+      "hcris_snf_beds_2024": 79,
+      "hcris_report_period": [
+        "01/01/2024",
+        "12/31/2024"
+      ],
+      "hcris_turnover_gap": null,
+      "hcris_reported_snf_mean_los_days_2024": 154.37,
+      "pac_stays_fy2024": 106,
+      "pac_covered_days_fy2024": 4927,
+      "pac_covered_days_per_stay_fy2024": 46.4811320754717
+    },
+    {
+      "snf_id": "335125",
+      "name": "Spring Creek Rehabilitation & Nursing Care Center",
+      "certified_beds": 188,
+      "hcris_admissions_2024": 379,
+      "hcris_discharges_2024": 402,
+      "hcris_occupied_days_2024": 65949,
+      "hcris_available_days_2024": 68808,
+      "hcris_snf_available_days_2024": 68808,
+      "hcris_snf_beds_2024": 188,
+      "hcris_report_period": [
+        "01/01/2024",
+        "12/31/2024"
+      ],
+      "hcris_turnover_gap": null,
+      "hcris_reported_snf_mean_los_days_2024": 164.05,
+      "pac_stays_fy2024": 231,
+      "pac_covered_days_fy2024": 10286,
+      "pac_covered_days_per_stay_fy2024": 44.52813852813853
+    },
+    {
+      "snf_id": "335131",
+      "name": "New Carlton Rehab and Nursing Center, LLC",
+      "certified_beds": 148,
+      "hcris_admissions_2024": 83,
+      "hcris_discharges_2024": 83,
+      "hcris_occupied_days_2024": 46263,
+      "hcris_available_days_2024": 54168,
+      "hcris_snf_available_days_2024": 54168,
+      "hcris_snf_beds_2024": 148,
+      "hcris_report_period": [
+        "01/01/2024",
+        "12/31/2024"
+      ],
+      "hcris_turnover_gap": null,
+      "hcris_reported_snf_mean_los_days_2024": 557.39,
+      "pac_stays_fy2024": 107,
+      "pac_covered_days_fy2024": 5736,
+      "pac_covered_days_per_stay_fy2024": 53.60747663551402
+    },
+    {
+      "snf_id": "335163",
+      "name": "Oxford Nursing Home",
+      "certified_beds": 235,
+      "hcris_admissions_2024": 189,
+      "hcris_discharges_2024": 211,
+      "hcris_occupied_days_2024": 74757,
+      "hcris_available_days_2024": 86010,
+      "hcris_snf_available_days_2024": 86010,
+      "hcris_snf_beds_2024": 235,
+      "hcris_report_period": [
+        "01/01/2024",
+        "12/31/2024"
+      ],
+      "hcris_turnover_gap": null,
+      "hcris_reported_snf_mean_los_days_2024": 354.3,
+      "pac_stays_fy2024": 192,
+      "pac_covered_days_fy2024": 9549,
+      "pac_covered_days_per_stay_fy2024": 49.734375
+    },
+    {
+      "snf_id": "335174",
+      "name": "Cobble Hill Health Center Inc",
+      "certified_beds": 364,
+      "hcris_admissions_2024": 690,
+      "hcris_discharges_2024": 699,
+      "hcris_occupied_days_2024": 127710,
+      "hcris_available_days_2024": 133224,
+      "hcris_snf_available_days_2024": 133224,
+      "hcris_snf_beds_2024": 364,
+      "hcris_report_period": [
+        "01/01/2024",
+        "12/31/2024"
+      ],
+      "hcris_turnover_gap": null,
+      "hcris_reported_snf_mean_los_days_2024": 182.7,
+      "pac_stays_fy2024": 258,
+      "pac_covered_days_fy2024": 9824,
+      "pac_covered_days_per_stay_fy2024": 38.07751937984496
+    },
+    {
+      "snf_id": "335178",
+      "name": "Brooklyn Center for Rehabilitation and Residential",
+      "certified_beds": 281,
+      "hcris_admissions_2024": 845,
+      "hcris_discharges_2024": 826,
+      "hcris_occupied_days_2024": 99270,
+      "hcris_available_days_2024": 102846,
+      "hcris_snf_available_days_2024": 102846,
+      "hcris_snf_beds_2024": 281,
+      "hcris_report_period": [
+        "01/01/2024",
+        "12/31/2024"
+      ],
+      "hcris_turnover_gap": null,
+      "hcris_reported_snf_mean_los_days_2024": 120.18,
+      "pac_stays_fy2024": 450,
+      "pac_covered_days_fy2024": 19590,
+      "pac_covered_days_per_stay_fy2024": 43.53333333333333
+    },
+    {
+      "snf_id": "335245",
+      "name": "Caton Park Rehabilitation and Nursing Center, LLC",
+      "certified_beds": 119,
+      "hcris_admissions_2024": 284,
+      "hcris_discharges_2024": 278,
+      "hcris_occupied_days_2024": 41234,
+      "hcris_available_days_2024": 43554,
+      "hcris_snf_available_days_2024": 43554,
+      "hcris_snf_beds_2024": 119,
+      "hcris_report_period": [
+        "01/01/2024",
+        "12/31/2024"
+      ],
+      "hcris_turnover_gap": null,
+      "hcris_reported_snf_mean_los_days_2024": 148.32,
+      "pac_stays_fy2024": 103,
+      "pac_covered_days_fy2024": 5107,
+      "pac_covered_days_per_stay_fy2024": 49.58252427184466
+    },
+    {
+      "snf_id": "335288",
+      "name": "Shore View Nursing  & Rehabilitation Center",
+      "certified_beds": 320,
+      "hcris_admissions_2024": 1031,
+      "hcris_discharges_2024": 1017,
+      "hcris_occupied_days_2024": 105017,
+      "hcris_available_days_2024": 366,
+      "hcris_snf_available_days_2024": 366,
+      "hcris_snf_beds_2024": 320,
+      "hcris_report_period": [
+        "01/01/2024",
+        "12/31/2024"
+      ],
+      "hcris_turnover_gap": null,
+      "hcris_reported_snf_mean_los_days_2024": 103.26,
+      "pac_stays_fy2024": 770,
+      "pac_covered_days_fy2024": 26148,
+      "pac_covered_days_per_stay_fy2024": 33.95844155844156
+    },
+    {
+      "snf_id": "335290",
+      "name": "The Chateau At Brooklyn Rehabilitation and Nursing",
+      "certified_beds": 189,
+      "hcris_admissions_2024": 627,
+      "hcris_discharges_2024": 627,
+      "hcris_occupied_days_2024": 66201,
+      "hcris_available_days_2024": 69174,
+      "hcris_snf_available_days_2024": 69174,
+      "hcris_snf_beds_2024": 189,
+      "hcris_report_period": [
+        "01/01/2024",
+        "12/31/2024"
+      ],
+      "hcris_turnover_gap": null,
+      "hcris_reported_snf_mean_los_days_2024": 105.58,
+      "pac_stays_fy2024": 419,
+      "pac_covered_days_fy2024": 18875,
+      "pac_covered_days_per_stay_fy2024": 45.04773269689738
+    },
+    {
+      "snf_id": "335328",
+      "name": "Palm Gardens Center for Nursing and Rehabilitation",
+      "certified_beds": 240,
+      "hcris_admissions_2024": 1111,
+      "hcris_discharges_2024": 1160,
+      "hcris_occupied_days_2024": 84171,
+      "hcris_available_days_2024": 135420,
+      "hcris_snf_available_days_2024": 135420,
+      "hcris_snf_beds_2024": 370,
+      "hcris_report_period": [
+        "01/01/2024",
+        "12/31/2024"
+      ],
+      "hcris_turnover_gap": null,
+      "hcris_reported_snf_mean_los_days_2024": 72.56,
+      "pac_stays_fy2024": 612,
+      "pac_covered_days_fy2024": 21819,
+      "pac_covered_days_per_stay_fy2024": 35.65196078431372
+    },
+    {
+      "snf_id": "335381",
+      "name": "Schulman and Schachne Institute for Nursing and Re",
+      "certified_beds": 448,
+      "hcris_admissions_2024": null,
+      "hcris_discharges_2024": null,
+      "hcris_occupied_days_2024": null,
+      "hcris_available_days_2024": null,
+      "hcris_snf_available_days_2024": null,
+      "hcris_snf_beds_2024": null,
+      "hcris_report_period": [
+        null,
+        null
+      ],
+      "hcris_turnover_gap": "provider_absent_from_cost_report_puf",
+      "hcris_reported_snf_mean_los_days_2024": null,
+      "pac_stays_fy2024": 100,
+      "pac_covered_days_fy2024": 3583,
+      "pac_covered_days_per_stay_fy2024": 35.83
+    },
+    {
+      "snf_id": "335411",
+      "name": "Sea Crest Nursing And Rehabilitation Center",
+      "certified_beds": 320,
+      "hcris_admissions_2024": 918,
+      "hcris_discharges_2024": 1011,
+      "hcris_occupied_days_2024": 99268,
+      "hcris_available_days_2024": 111630,
+      "hcris_snf_available_days_2024": 111630,
+      "hcris_snf_beds_2024": 305,
+      "hcris_report_period": [
+        "01/01/2024",
+        "12/31/2024"
+      ],
+      "hcris_turnover_gap": null,
+      "hcris_reported_snf_mean_los_days_2024": 98.19,
+      "pac_stays_fy2024": 415,
+      "pac_covered_days_fy2024": 13785,
+      "pac_covered_days_per_stay_fy2024": 33.21686746987952
+    },
+    {
+      "snf_id": "335470",
+      "name": "Boro Park Center for Rehabilitation and Healthcare",
+      "certified_beds": 510,
+      "hcris_admissions_2024": 1899,
+      "hcris_discharges_2024": 1923,
+      "hcris_occupied_days_2024": 176959,
+      "hcris_available_days_2024": 184464,
+      "hcris_snf_available_days_2024": 184464,
+      "hcris_snf_beds_2024": 504,
+      "hcris_report_period": [
+        "01/01/2024",
+        "12/31/2024"
+      ],
+      "hcris_turnover_gap": null,
+      "hcris_reported_snf_mean_los_days_2024": 92.02,
+      "pac_stays_fy2024": 1317,
+      "pac_covered_days_fy2024": 51940,
+      "pac_covered_days_per_stay_fy2024": 39.43811693242217
+    },
+    {
+      "snf_id": "335513",
+      "name": "Seagate Rehabilitation And Nursing Center",
+      "certified_beds": 360,
+      "hcris_admissions_2024": 642,
+      "hcris_discharges_2024": 625,
+      "hcris_occupied_days_2024": 128327,
+      "hcris_available_days_2024": 131760,
+      "hcris_snf_available_days_2024": 131760,
+      "hcris_snf_beds_2024": 360,
+      "hcris_report_period": [
+        "01/01/2024",
+        "12/31/2024"
+      ],
+      "hcris_turnover_gap": null,
+      "hcris_reported_snf_mean_los_days_2024": 205.32,
+      "pac_stays_fy2024": 484,
+      "pac_covered_days_fy2024": 20170,
+      "pac_covered_days_per_stay_fy2024": 41.67355371900826
+    },
+    {
+      "snf_id": "335516",
+      "name": "The Phoenix Rehabilitation and Nursing Center",
+      "certified_beds": 400,
+      "hcris_admissions_2024": 1030,
+      "hcris_discharges_2024": 1062,
+      "hcris_occupied_days_2024": 142768,
+      "hcris_available_days_2024": 146400,
+      "hcris_snf_available_days_2024": 146400,
+      "hcris_snf_beds_2024": 400,
+      "hcris_report_period": [
+        "01/01/2024",
+        "12/31/2024"
+      ],
+      "hcris_turnover_gap": null,
+      "hcris_reported_snf_mean_los_days_2024": 134.43,
+      "pac_stays_fy2024": 471,
+      "pac_covered_days_fy2024": 21197,
+      "pac_covered_days_per_stay_fy2024": 45.004246284501065
+    },
+    {
+      "snf_id": "335523",
+      "name": "Norwegian Christian Home And Health Center",
+      "certified_beds": 135,
+      "hcris_admissions_2024": 427,
+      "hcris_discharges_2024": 442,
+      "hcris_occupied_days_2024": 46240,
+      "hcris_available_days_2024": 49410,
+      "hcris_snf_available_days_2024": 49410,
+      "hcris_snf_beds_2024": 135,
+      "hcris_report_period": [
+        "01/01/2024",
+        "12/31/2024"
+      ],
+      "hcris_turnover_gap": null,
+      "hcris_reported_snf_mean_los_days_2024": 104.62,
+      "pac_stays_fy2024": 281,
+      "pac_covered_days_fy2024": 8879,
+      "pac_covered_days_per_stay_fy2024": 31.597864768683273
+    },
+    {
+      "snf_id": "335537",
+      "name": "Rutland Nursing Home, Inc",
+      "certified_beds": 538,
+      "hcris_admissions_2024": 664,
+      "hcris_discharges_2024": 673,
+      "hcris_occupied_days_2024": 162925,
+      "hcris_available_days_2024": 170556,
+      "hcris_snf_available_days_2024": 170556,
+      "hcris_snf_beds_2024": 466,
+      "hcris_report_period": [
+        "01/01/2024",
+        "12/31/2024"
+      ],
+      "hcris_turnover_gap": null,
+      "hcris_reported_snf_mean_los_days_2024": 242.09,
+      "pac_stays_fy2024": 64,
+      "pac_covered_days_fy2024": 2358,
+      "pac_covered_days_per_stay_fy2024": 36.84375
+    },
+    {
+      "snf_id": "335538",
+      "name": "Concord Nursing and Rehabilitation Center",
+      "certified_beds": 140,
+      "hcris_admissions_2024": 232,
+      "hcris_discharges_2024": 235,
+      "hcris_occupied_days_2024": 48859,
+      "hcris_available_days_2024": 51240,
+      "hcris_snf_available_days_2024": 51240,
+      "hcris_snf_beds_2024": 140,
+      "hcris_report_period": [
+        "01/01/2024",
+        "12/31/2024"
+      ],
+      "hcris_turnover_gap": null,
+      "hcris_reported_snf_mean_los_days_2024": 207.91,
+      "pac_stays_fy2024": 88,
+      "pac_covered_days_fy2024": 4307,
+      "pac_covered_days_per_stay_fy2024": 48.94318181818182
+    },
+    {
+      "snf_id": "335545",
+      "name": "King David Center for Nursing And Rehabilitation",
+      "certified_beds": 271,
+      "hcris_admissions_2024": 317,
+      "hcris_discharges_2024": 342,
+      "hcris_occupied_days_2024": 96687,
+      "hcris_available_days_2024": 99186,
+      "hcris_snf_available_days_2024": 99186,
+      "hcris_snf_beds_2024": 271,
+      "hcris_report_period": [
+        "01/01/2024",
+        "12/31/2024"
+      ],
+      "hcris_turnover_gap": null,
+      "hcris_reported_snf_mean_los_days_2024": 282.71,
+      "pac_stays_fy2024": 466,
+      "pac_covered_days_fy2024": 21034,
+      "pac_covered_days_per_stay_fy2024": 45.137339055793994
+    },
+    {
+      "snf_id": "335558",
+      "name": "Bensonhurst Center For Rehabilitation & Healthcare",
+      "certified_beds": 200,
+      "hcris_admissions_2024": 732,
+      "hcris_discharges_2024": 804,
+      "hcris_occupied_days_2024": 71808,
+      "hcris_available_days_2024": 73200,
+      "hcris_snf_available_days_2024": 73200,
+      "hcris_snf_beds_2024": 200,
+      "hcris_report_period": [
+        "01/01/2024",
+        "12/31/2024"
+      ],
+      "hcris_turnover_gap": null,
+      "hcris_reported_snf_mean_los_days_2024": 89.31,
+      "pac_stays_fy2024": 680,
+      "pac_covered_days_fy2024": 29671,
+      "pac_covered_days_per_stay_fy2024": 43.633823529411764
+    },
+    {
+      "snf_id": "335560",
+      "name": "The Monarch at Brooklyn Rehabilitation and Nursing",
+      "certified_beds": 200,
+      "hcris_admissions_2024": 461,
+      "hcris_discharges_2024": 459,
+      "hcris_occupied_days_2024": 69839,
+      "hcris_available_days_2024": 73200,
+      "hcris_snf_available_days_2024": 73200,
+      "hcris_snf_beds_2024": 200,
+      "hcris_report_period": [
+        "01/01/2024",
+        "12/31/2024"
+      ],
+      "hcris_turnover_gap": null,
+      "hcris_reported_snf_mean_los_days_2024": 152.15,
+      "pac_stays_fy2024": 283,
+      "pac_covered_days_fy2024": 12097,
+      "pac_covered_days_per_stay_fy2024": 42.745583038869256
+    },
+    {
+      "snf_id": "335604",
+      "name": "Brooklyn United Methodist Church Home",
+      "certified_beds": 120,
+      "hcris_admissions_2024": 149,
+      "hcris_discharges_2024": 144,
+      "hcris_occupied_days_2024": 41985,
+      "hcris_available_days_2024": 43920,
+      "hcris_snf_available_days_2024": 43920,
+      "hcris_snf_beds_2024": 120,
+      "hcris_report_period": [
+        "01/01/2024",
+        "12/31/2024"
+      ],
+      "hcris_turnover_gap": null,
+      "hcris_reported_snf_mean_los_days_2024": 291.56,
+      "pac_stays_fy2024": 50,
+      "pac_covered_days_fy2024": 2149,
+      "pac_covered_days_per_stay_fy2024": 42.98
+    },
+    {
+      "snf_id": "335609",
+      "name": "Crown Heights Center for Nursing and Rehabilitatio",
+      "certified_beds": 295,
+      "hcris_admissions_2024": 293,
+      "hcris_discharges_2024": 497,
+      "hcris_occupied_days_2024": 104961,
+      "hcris_available_days_2024": 107970,
+      "hcris_snf_available_days_2024": 107970,
+      "hcris_snf_beds_2024": 295,
+      "hcris_report_period": [
+        "01/01/2024",
+        "12/31/2024"
+      ],
+      "hcris_turnover_gap": null,
+      "hcris_reported_snf_mean_los_days_2024": 211.19,
+      "pac_stays_fy2024": 369,
+      "pac_covered_days_fy2024": 19052,
+      "pac_covered_days_per_stay_fy2024": 51.63143631436314
+    },
+    {
+      "snf_id": "335625",
+      "name": "Downtown Brooklyn Nursing & Rehabilitation Center",
+      "certified_beds": 320,
+      "hcris_admissions_2024": 343,
+      "hcris_discharges_2024": 658,
+      "hcris_occupied_days_2024": 107538,
+      "hcris_available_days_2024": 117120,
+      "hcris_snf_available_days_2024": 117120,
+      "hcris_snf_beds_2024": 320,
+      "hcris_report_period": [
+        "01/01/2024",
+        "12/31/2024"
+      ],
+      "hcris_turnover_gap": null,
+      "hcris_reported_snf_mean_los_days_2024": 163.43,
+      "pac_stays_fy2024": 358,
+      "pac_covered_days_fy2024": 14413,
+      "pac_covered_days_per_stay_fy2024": 40.25977653631285
+    },
+    {
+      "snf_id": "335626",
+      "name": "Bedford Center for Nursing and Rehabilitation",
+      "certified_beds": 200,
+      "hcris_admissions_2024": 102,
+      "hcris_discharges_2024": 93,
+      "hcris_occupied_days_2024": 70655,
+      "hcris_available_days_2024": 73200,
+      "hcris_snf_available_days_2024": 73200,
+      "hcris_snf_beds_2024": 200,
+      "hcris_report_period": [
+        "01/01/2024",
+        "12/31/2024"
+      ],
+      "hcris_turnover_gap": null,
+      "hcris_reported_snf_mean_los_days_2024": 759.73,
+      "pac_stays_fy2024": 320,
+      "pac_covered_days_fy2024": 14756,
+      "pac_covered_days_per_stay_fy2024": 46.1125
+    },
+    {
+      "snf_id": "335637",
+      "name": "Brooklyn-Queens Nursing Home",
+      "certified_beds": 140,
+      "hcris_admissions_2024": 355,
+      "hcris_discharges_2024": 355,
+      "hcris_occupied_days_2024": 50201,
+      "hcris_available_days_2024": 51240,
+      "hcris_snf_available_days_2024": 51240,
+      "hcris_snf_beds_2024": 140,
+      "hcris_report_period": [
+        "01/01/2024",
+        "12/31/2024"
+      ],
+      "hcris_turnover_gap": null,
+      "hcris_reported_snf_mean_los_days_2024": 141.41,
+      "pac_stays_fy2024": 268,
+      "pac_covered_days_fy2024": 12486,
+      "pac_covered_days_per_stay_fy2024": 46.58955223880597
+    },
+    {
+      "snf_id": "335648",
+      "name": "Ditmas Park Care Center",
+      "certified_beds": 200,
+      "hcris_admissions_2024": 623,
+      "hcris_discharges_2024": 1020,
+      "hcris_occupied_days_2024": 74351,
+      "hcris_available_days_2024": 80520,
+      "hcris_snf_available_days_2024": 80520,
+      "hcris_snf_beds_2024": 220,
+      "hcris_report_period": [
+        "01/01/2024",
+        "12/31/2024"
+      ],
+      "hcris_turnover_gap": null,
+      "hcris_reported_snf_mean_los_days_2024": 72.89,
+      "pac_stays_fy2024": 686,
+      "pac_covered_days_fy2024": 25970,
+      "pac_covered_days_per_stay_fy2024": 37.857142857142854
+    },
+    {
+      "snf_id": "335653",
+      "name": "Menorah Home & Hospital For Aged & Infirm",
+      "certified_beds": 436,
+      "hcris_admissions_2024": 1422,
+      "hcris_discharges_2024": 1419,
+      "hcris_occupied_days_2024": 155834,
+      "hcris_available_days_2024": 159576,
+      "hcris_snf_available_days_2024": 159576,
+      "hcris_snf_beds_2024": 436,
+      "hcris_report_period": [
+        "01/01/2024",
+        "12/31/2024"
+      ],
+      "hcris_turnover_gap": null,
+      "hcris_reported_snf_mean_los_days_2024": 109.82,
+      "pac_stays_fy2024": 923,
+      "pac_covered_days_fy2024": 29458,
+      "pac_covered_days_per_stay_fy2024": 31.91549295774648
+    },
+    {
+      "snf_id": "335656",
+      "name": "Haym Solomon Home for the Aged",
+      "certified_beds": 240,
+      "hcris_admissions_2024": 906,
+      "hcris_discharges_2024": 879,
+      "hcris_occupied_days_2024": 84039,
+      "hcris_available_days_2024": 87840,
+      "hcris_snf_available_days_2024": 87840,
+      "hcris_snf_beds_2024": 240,
+      "hcris_report_period": [
+        "01/01/2024",
+        "12/31/2024"
+      ],
+      "hcris_turnover_gap": null,
+      "hcris_reported_snf_mean_los_days_2024": 95.61,
+      "pac_stays_fy2024": 834,
+      "pac_covered_days_fy2024": 31394,
+      "pac_covered_days_per_stay_fy2024": 37.642685851318944
+    },
+    {
+      "snf_id": "335673",
+      "name": "Four Seasons Nursing and Rehabilitation Center",
+      "certified_beds": 270,
+      "hcris_admissions_2024": 722,
+      "hcris_discharges_2024": 677,
+      "hcris_occupied_days_2024": 93776,
+      "hcris_available_days_2024": 98820,
+      "hcris_snf_available_days_2024": 98820,
+      "hcris_snf_beds_2024": 270,
+      "hcris_report_period": [
+        "01/01/2024",
+        "12/31/2024"
+      ],
+      "hcris_turnover_gap": null,
+      "hcris_reported_snf_mean_los_days_2024": 119.01,
+      "pac_stays_fy2024": 344,
+      "pac_covered_days_fy2024": 15264,
+      "pac_covered_days_per_stay_fy2024": 44.372093023255815
+    },
+    {
+      "snf_id": "335677",
+      "name": "Sheepshead Nursing & Rehabilitation Center",
+      "certified_beds": 200,
+      "hcris_admissions_2024": 792,
+      "hcris_discharges_2024": 799,
+      "hcris_occupied_days_2024": 70287,
+      "hcris_available_days_2024": 73200,
+      "hcris_snf_available_days_2024": 73200,
+      "hcris_snf_beds_2024": 200,
+      "hcris_report_period": [
+        "01/01/2024",
+        "12/31/2024"
+      ],
+      "hcris_turnover_gap": null,
+      "hcris_reported_snf_mean_los_days_2024": 87.97,
+      "pac_stays_fy2024": 632,
+      "pac_covered_days_fy2024": 19357,
+      "pac_covered_days_per_stay_fy2024": 30.628164556962027
+    },
+    {
+      "snf_id": "335703",
+      "name": "Bushwick Center for Rehabilitation and Health Care",
+      "certified_beds": 225,
+      "hcris_admissions_2024": 463,
+      "hcris_discharges_2024": 457,
+      "hcris_occupied_days_2024": 79502,
+      "hcris_available_days_2024": 82350,
+      "hcris_snf_available_days_2024": 82350,
+      "hcris_snf_beds_2024": 225,
+      "hcris_report_period": [
+        "01/01/2024",
+        "12/31/2024"
+      ],
+      "hcris_turnover_gap": null,
+      "hcris_reported_snf_mean_los_days_2024": 173.96,
+      "pac_stays_fy2024": 256,
+      "pac_covered_days_fy2024": 11109,
+      "pac_covered_days_per_stay_fy2024": 43.39453125
+    },
+    {
+      "snf_id": "335710",
+      "name": "Hamilton Park Nursing and Rehabilitation Center",
+      "certified_beds": 200,
+      "hcris_admissions_2024": 380,
+      "hcris_discharges_2024": 571,
+      "hcris_occupied_days_2024": 71881,
+      "hcris_available_days_2024": 73200,
+      "hcris_snf_available_days_2024": 73200,
+      "hcris_snf_beds_2024": 200,
+      "hcris_report_period": [
+        "01/01/2024",
+        "12/31/2024"
+      ],
+      "hcris_turnover_gap": null,
+      "hcris_reported_snf_mean_los_days_2024": 125.89,
+      "pac_stays_fy2024": 523,
+      "pac_covered_days_fy2024": 25734,
+      "pac_covered_days_per_stay_fy2024": 49.20458891013384
+    },
+    {
+      "snf_id": "335720",
+      "name": "Atrium Center for Rehabilitation and Nursing",
+      "certified_beds": 380,
+      "hcris_admissions_2024": 799,
+      "hcris_discharges_2024": 773,
+      "hcris_occupied_days_2024": 136125,
+      "hcris_available_days_2024": 139080,
+      "hcris_snf_available_days_2024": 139080,
+      "hcris_snf_beds_2024": 380,
+      "hcris_report_period": [
+        "01/01/2024",
+        "12/31/2024"
+      ],
+      "hcris_turnover_gap": null,
+      "hcris_reported_snf_mean_los_days_2024": 176.1,
+      "pac_stays_fy2024": 517,
+      "pac_covered_days_fy2024": 25217,
+      "pac_covered_days_per_stay_fy2024": 48.77562862669246
+    },
+    {
+      "snf_id": "335748",
+      "name": "Saints Joachim & Anne Nursing and Rehabilitation C",
+      "certified_beds": 200,
+      "hcris_admissions_2024": 388,
+      "hcris_discharges_2024": 359,
+      "hcris_occupied_days_2024": 63745,
+      "hcris_available_days_2024": 73200,
+      "hcris_snf_available_days_2024": 73200,
+      "hcris_snf_beds_2024": 200,
+      "hcris_report_period": [
+        "01/01/2024",
+        "12/31/2024"
+      ],
+      "hcris_turnover_gap": null,
+      "hcris_reported_snf_mean_los_days_2024": 177.56,
+      "pac_stays_fy2024": 162,
+      "pac_covered_days_fy2024": 6179,
+      "pac_covered_days_per_stay_fy2024": 38.141975308641975
+    },
+    {
+      "snf_id": "335805",
+      "name": "Dr Susan Smith Mckinney Nursing and Rehabilitation",
+      "certified_beds": 320,
+      "hcris_admissions_2024": null,
+      "hcris_discharges_2024": null,
+      "hcris_occupied_days_2024": null,
+      "hcris_available_days_2024": null,
+      "hcris_snf_available_days_2024": null,
+      "hcris_snf_beds_2024": null,
+      "hcris_report_period": [
+        "07/01/2024",
+        "06/30/2025"
+      ],
+      "hcris_turnover_gap": "cost_report_dates_do_not_match_calendar_2024",
+      "hcris_reported_snf_mean_los_days_2024": null,
+      "pac_stays_fy2024": 104,
+      "pac_covered_days_fy2024": 4085,
+      "pac_covered_days_per_stay_fy2024": 39.27884615384615
+    },
+    {
+      "snf_id": "335811",
+      "name": "Linden Center For Nursing And Rehabilitation",
+      "certified_beds": 280,
+      "hcris_admissions_2024": 269,
+      "hcris_discharges_2024": 339,
+      "hcris_occupied_days_2024": 99760,
+      "hcris_available_days_2024": 102480,
+      "hcris_snf_available_days_2024": 102480,
+      "hcris_snf_beds_2024": 280,
+      "hcris_report_period": [
+        "01/01/2024",
+        "12/31/2024"
+      ],
+      "hcris_turnover_gap": null,
+      "hcris_reported_snf_mean_los_days_2024": 294.28,
+      "pac_stays_fy2024": 312,
+      "pac_covered_days_fy2024": 15913,
+      "pac_covered_days_per_stay_fy2024": 51.00320512820513
+    },
+    {
+      "snf_id": "335826",
+      "name": "Buena Vida Rehab and Nursing Center",
+      "certified_beds": 240,
+      "hcris_admissions_2024": 520,
+      "hcris_discharges_2024": 470,
+      "hcris_occupied_days_2024": 84625,
+      "hcris_available_days_2024": 87840,
+      "hcris_snf_available_days_2024": 87840,
+      "hcris_snf_beds_2024": 240,
+      "hcris_report_period": [
+        "01/01/2024",
+        "12/31/2024"
+      ],
+      "hcris_turnover_gap": null,
+      "hcris_reported_snf_mean_los_days_2024": 180.05,
+      "pac_stays_fy2024": 313,
+      "pac_covered_days_fy2024": 14203,
+      "pac_covered_days_per_stay_fy2024": 45.37699680511182
+    },
+    {
+      "snf_id": "335847",
+      "name": "Hopkins Center for Rehabilitation and Healthcare",
+      "certified_beds": 288,
+      "hcris_admissions_2024": 529,
+      "hcris_discharges_2024": 572,
+      "hcris_occupied_days_2024": 102862,
+      "hcris_available_days_2024": 105408,
+      "hcris_snf_available_days_2024": 105408,
+      "hcris_snf_beds_2024": 288,
+      "hcris_report_period": [
+        "01/01/2024",
+        "12/31/2024"
+      ],
+      "hcris_turnover_gap": null,
+      "hcris_reported_snf_mean_los_days_2024": 179.83,
+      "pac_stays_fy2024": 352,
+      "pac_covered_days_fy2024": 15182,
+      "pac_covered_days_per_stay_fy2024": 43.13068181818182
+    }
+  ],
+  "summary": {
+    "hospital_count": 13,
+    "snf_count": 40,
+    "hospital_annual_all_discharges": 200178,
+    "hospital_annual_to_any_snf": 20250,
+    "hcris_exact_calendar_reports": 38,
+    "hcris_complete_turnover_reports": 37,
+    "hcris_observed_admissions": 21802,
+    "hcris_observed_discharges": 23132,
+    "pac_stays_fy2024": 15373,
+    "pac_covered_days_fy2024": 629415,
+    "certified_beds_q4_2024": 10479
+  },
+  "provenance": {
+    "network": {
+      "file": "nyc_data/brooklyn_2024/network.json",
+      "sha256": "49667609df96f2d845f28e934e2f4c66729fee546a98d9fed93618cd8d1bc295",
+      "use": "Facility ID and display-name scope for source collection."
+    },
+    "sparcs": {
+      "landing": "https://health.data.ny.gov/Health/Hospital-Inpatient-Discharges-SPARCS-De-Identified/sf4k-39ay",
+      "period": "Calendar year 2024 (366 days)",
+      "population": "All inpatient discharge encounters at the 13 Kings County PFIs",
+      "disposition": "Exact match Skilled Nursing Home, from any payer and to any receiving facility",
+      "download": "https://health.data.ny.gov/resource/sf4k-39ay.json?%24select=permanent_facility_id%2Cpatient_disposition%2Ccount%28%2A%29+as+discharge_count&%24where=hospital_county%3D%27Kings%27+and+permanent_facility_id+in+%28%27001286%27%2C%27001288%27%2C%27001293%27%2C%27001294%27%2C%27001301%27%2C%27001304%27%2C%27001305%27%2C%27001306%27%2C%27001309%27%2C%27001318%27%2C%27001320%27%2C%27001324%27%2C%27001692%27%29&%24group=permanent_facility_id%2Cpatient_disposition&%24order=permanent_facility_id%2Cpatient_disposition&%24limit=10000",
+      "sha256": "ba6c72931bf3fe4ea1401ea90024d8d5ec4ca9984061cf357b4a9f1c7eae5c29",
+      "bytes": 19563
+    },
+    "hcris": {
+      "landing": "https://data.cms.gov/provider-compliance/cost-reports/skilled-nursing-facility-cost-report",
+      "period": "Exact January 1 through December 31, 2024 reports only",
+      "fields": {
+        "hcris_admissions_2024": "SNF Admissions Total",
+        "hcris_discharges_2024": "SNF Discharges Total",
+        "hcris_occupied_days_2024": "Total Days Total",
+        "hcris_available_days_2024": "Total Bed Days Available",
+        "hcris_snf_available_days_2024": "SNF Bed Days Available",
+        "hcris_snf_beds_2024": "SNF Number of Beds",
+        "hcris_reported_snf_mean_los_days_2024": "SNF Average Length of Stay Total"
+      },
+      "population": "All-payer admissions and discharges of the reported SNF component, across all origins",
+      "bed_days_scope": "Total Days Total and Total Bed Days Available are whole-report values. SNF Bed Days Available is a separate component field.",
+      "stay_scope": "Provider-reported overall SNF average length of stay pools long and short stays. Patient-level hospital transfer stays are not observed.",
+      "download": "https://data.cms.gov/sites/default/files/2026-10/0f2b9acd-7ed2-4984-b0d7-6ec003493c1c/CostReportsnf_Final_24.csv",
+      "sha256": "adcef64de8d15b772aa37ca03bba162e78f781d22198b8fbb478810685e6c05c",
+      "bytes": 8490747
+    },
+    "pac": {
+      "landing": "https://data.cms.gov/provider-summary-by-type-of-service/medicare-post-acute-care-hospice/medicare-post-acute-care-utilization-skilled-nursing-facility-by-geography-and-provider",
+      "period": "Federal fiscal year 2024 (October 2023 to September 2024, 366 days)",
+      "population": "Original Medicare fee-for-service provider aggregate, all admission origins",
+      "stay_scope": "TOT_SRVC_DAYS / TOT_EPSD_STAY_CNT measures covered days per reported stay, an aggregate proxy for post-acute stay duration.",
+      "download": "https://data.cms.gov/sites/default/files/2026-07/aef4ec54-f674-41a1-9abb-b10e084910ab/RY26_PACPUF_SNF_2024_main_S.csv",
+      "sha256": "72c218a5d68e44ab74e0c413d201bf754760733e826af17c41585504f16d31ea",
+      "bytes": 3462484
+    },
+    "pos": {
+      "landing": "https://catalog.data.gov/dataset/provider-of-services-file-quality-improvement-and-evaluation-system-2024-12-02",
+      "period": "2024 Q4 provider certification snapshot",
+      "fields": {
+        "certified_beds": "CRTFD_BED_CNT"
+      },
+      "download": "https://data.cms.gov/sites/default/files/2025-01/b5fb8b31-8e6e-41d0-8d73-8da1e2185ee2/PQWB.POSQ.OTHER.DATA.DEC24.csv",
+      "sha256": "25cbd95b347dfc92130d4a4a3bc7c79dc7bbd8fbd1a16fc294029f22e7bfcb09",
+      "bytes": 83978787
+    },
+    "retrieved_at_utc": "2026-12-02T18:52:04.148689+00:00"
+  },
+  "omissions": {
+    "hcris_turnover": [
+      {
+        "snf_id": "335070",
+        "name": "Brooklyn Gardens Nursing & Rehabilitation Center",
+        "reason": "calendar_cost_report_turnover_fields_blank",
+        "reported_period": [
+          "01/01/2024",
+          "12/31/2024"
+        ]
+      },
+      {
+        "snf_id": "335381",
+        "name": "Schulman and Schachne Institute for Nursing and Re",
+        "reason": "provider_absent_from_cost_report_puf",
+        "reported_period": [
+          null,
+          null
+        ]
+      },
+      {
+        "snf_id": "335805",
+        "name": "Dr Susan Smith Mckinney Nursing and Rehabilitation",
+        "reason": "cost_report_dates_do_not_match_calendar_2024",
+        "reported_period": [
+          "07/01/2024",
+          "06/30/2025"
+        ]
+      }
+    ],
+    "cross_source": [
+      "Origin-hospital to receiving-SNF linkage and share entering the 40 facilities",
+      "Admission-ready timestamps and dated SNF bed release events",
+      "Openings allocable to these 13 hospitals and actual patient compatibility",
+      "Patient-level all-payer post-acute stay distribution"
+    ]
+  }
+}

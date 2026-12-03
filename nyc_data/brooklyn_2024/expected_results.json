@@ -1,0 +1,193 @@
+{
+  "provenance": {
+    "description": "Reference metrics from the four independently verified Brooklyn 2024 experiment outputs.",
+    "audit_sha256": {
+      "turnover": "04c9276387112f2f4bed2fe70b43443a8f297068105a06255ebb360730fa29f8",
+      "snf_choice": "0247ec33375a75f430e2ae0c5031452f28b4e18cdaa32921204073cc04af6ab3",
+      "rolling": "3c76b7704fc948158506abedf6a60e9af302d681a8ee63581563a6ac83979820",
+      "rolling_arrivals": "e6d400a5eb514c21ddd25570b74817b5e3ce249194f7a5cd3978057463c9b98c"
+    }
+  },
+  "seeds": [
+    2024,
+    2025,
+    2026,
+    2027,
+    2028
+  ],
+  "calibration": {
+    "participating_beds": 1211,
+    "any_snf_discharges_per_day": 55.32786885245902,
+    "fluid_ceiling_expected_ready_per_day": 25.32304896245522,
+    "expected_daily_turnover_all_participating_snfs": 29.954155674929787,
+    "initial_occupied": 1141
+  },
+  "turnover": {
+    "low": {
+      "fraction_of_fluid_ceiling": 0.65,
+      "expected_ready_per_day": 16.459981825595893,
+      "assumed_share_of_13_to_any_snf": 0.2974989307737332,
+      "local": {
+        "measured_patients": 14747,
+        "mean_wait_hours": 2.998529825261511,
+        "p90_wait_hours": 5.397966953903051,
+        "wait_over_24h_share": 0.0,
+        "mean_backlog_end": 3.6
+      },
+      "ccn": {
+        "measured_patients": 14747,
+        "mean_wait_hours": 2.998529825261511,
+        "p90_wait_hours": 5.397966953903051,
+        "wait_over_24h_share": 0.0,
+        "mean_backlog_end": 3.6
+      }
+    },
+    "near": {
+      "fraction_of_fluid_ceiling": 0.92,
+      "expected_ready_per_day": 23.297205045458803,
+      "assumed_share_of_13_to_any_snf": 0.42107540971051466,
+      "local": {
+        "measured_patients": 20908,
+        "mean_wait_hours": 13.456208430825097,
+        "p90_wait_hours": 42.46625875920654,
+        "wait_over_24h_share": 0.1606083795676296,
+        "mean_backlog_end": 16.6
+      },
+      "ccn": {
+        "measured_patients": 20908,
+        "mean_wait_hours": 7.220891805609868,
+        "p90_wait_hours": 19.61569985800088,
+        "wait_over_24h_share": 0.07714750334800076,
+        "mean_backlog_end": 9.2
+      }
+    },
+    "over": {
+      "fraction_of_fluid_ceiling": 1.12,
+      "expected_ready_per_day": 28.36181483794985,
+      "assumed_share_of_13_to_any_snf": 0.5126135422562788,
+      "local": {
+        "measured_patients": 25364,
+        "mean_wait_hours": 713.28938022941,
+        "p90_wait_hours": 2242.6438912029816,
+        "wait_over_24h_share": 0.5737265415549598,
+        "mean_backlog_end": 970.6
+      },
+      "ccn": {
+        "measured_patients": 25364,
+        "mean_wait_hours": 557.9302097515673,
+        "p90_wait_hours": 1061.7324352126097,
+        "wait_over_24h_share": 0.6844740577196026,
+        "mean_backlog_end": 775
+      }
+    }
+  },
+  "snf_choice": {
+    "baseline": {
+      "measured_patients": 20908,
+      "mean_wait_hours": 7.220891805609868,
+      "p90_wait_hours": 19.61569985800088,
+      "wait_over_24h_share": 0.07714750334800076,
+      "mean_daily_backlog": 9.846666666666666,
+      "mean_time_weighted_backlog": 6.981222494059774,
+      "mean_end_backlog": 9.2
+    },
+    "choice": {
+      "measured_patients": 20908,
+      "mean_wait_hours": 3.5028891272092557,
+      "p90_wait_hours": 5.575550910997663,
+      "wait_over_24h_share": 0.00731777310120528,
+      "mean_daily_backlog": 6.266666666666667,
+      "mean_time_weighted_backlog": 3.3906669385042187,
+      "mean_end_backlog": 5.6
+    }
+  },
+  "rolling": {
+    "baseline": {
+      "measured_patients": 20908,
+      "mean_wait_hours": 3.5028891272092557,
+      "p90_wait_hours": 5.575550910997663,
+      "wait_over_24h_share": 0.00731777310120528,
+      "mean_daily_backlog": 6.266666666666667,
+      "mean_time_weighted_backlog": 3.3906669385042187,
+      "mean_end_backlog": 5.6
+    },
+    "h6": {
+      "measured_patients": 20908,
+      "mean_wait_hours": 5.112799209474417,
+      "p90_wait_hours": 6.524065114615041,
+      "wait_over_24h_share": 0.03998469485364454,
+      "mean_daily_backlog": 7.817777777777778,
+      "mean_time_weighted_backlog": 4.943722494059775,
+      "mean_end_backlog": 7.4
+    },
+    "h48": {
+      "measured_patients": 20908,
+      "mean_wait_hours": 5.030151419154922,
+      "p90_wait_hours": 5.935079565205342,
+      "wait_over_24h_share": 0.0381193801415726,
+      "mean_daily_backlog": 7.7188888888888885,
+      "mean_time_weighted_backlog": 4.865944716281996,
+      "mean_end_backlog": 6.6
+    }
+  },
+  "rolling_arrivals": {
+    "original": {
+      "ccn": {
+        "measured_patients": 20908,
+        "mean_wait_hours": 5.112799209474417,
+        "p90_wait_hours": 6.524065114615041,
+        "wait_over_24h_share": 0.03998469485364454,
+        "mean_daily_backlog": 7.817777777777778,
+        "mean_time_weighted_backlog": 4.943722494059775,
+        "mean_end_backlog": 7.4
+      },
+      "rolling_mean": {
+        "measured_patients": 20908,
+        "mean_wait_hours": 4.995714839855133,
+        "p90_wait_hours": 5.970397924662393,
+        "wait_over_24h_share": 0.03931509470059307,
+        "mean_daily_backlog": 7.688888888888889,
+        "mean_time_weighted_backlog": 4.8301113829486635,
+        "mean_end_backlog": 7
+      },
+      "rolling_sampled": {
+        "measured_patients": 20908,
+        "mean_wait_hours": 5.030151419154922,
+        "p90_wait_hours": 5.935079565205342,
+        "wait_over_24h_share": 0.0381193801415726,
+        "mean_daily_backlog": 7.7188888888888885,
+        "mean_time_weighted_backlog": 4.865944716281996,
+        "mean_end_backlog": 6.6
+      }
+    },
+    "afternoon": {
+      "ccn": {
+        "measured_patients": 20908,
+        "mean_wait_hours": 4.432805694849949,
+        "p90_wait_hours": 5.81736042067314,
+        "wait_over_24h_share": 0.026784006122058543,
+        "mean_daily_backlog": 2.1566666666666667,
+        "mean_time_weighted_backlog": 4.279402845737164,
+        "mean_end_backlog": 3.4
+      },
+      "rolling_mean": {
+        "measured_patients": 20908,
+        "mean_wait_hours": 5.08767464453428,
+        "p90_wait_hours": 5.892345407723042,
+        "wait_over_24h_share": 0.04031949493017027,
+        "mean_daily_backlog": 2.901111111111111,
+        "mean_time_weighted_backlog": 4.916902845737164,
+        "mean_end_backlog": 2.8
+      },
+      "rolling_sampled": {
+        "measured_patients": 20908,
+        "mean_wait_hours": 4.223603475603728,
+        "p90_wait_hours": 5.781231259184096,
+        "wait_over_24h_share": 0.0218576621388942,
+        "mean_daily_backlog": 1.8788888888888888,
+        "mean_time_weighted_backlog": 4.086902845737164,
+        "mean_end_backlog": 1.8
+      }
+    }
+  }
+}
