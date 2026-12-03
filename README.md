@@ -6,6 +6,41 @@ The implementation provides **Phase 1.1 acceptance workflow timing**, **Phase 1.
 
 ## Run the experiments and report
 
+### Reproduce the 2024 Brooklyn comparisons
+
+Run the batch suite with Python 3.10 or newer. It uses the standard library
+and packaged 2024 public aggregates and candidate lists.
+
+```sh
+python run_brooklyn_suite.py --output-dir outputs/brooklyn-replay --workers 2
+python verify_brooklyn_2024.py --output-dir outputs/brooklyn-replay
+```
+
+Choose a new output directory for each replay. You can also call the scripts
+by absolute path from a different working directory. A directory can contain
+spaces. The verifier checks the saved replays and compares them with the
+packaged reference metrics. The suite writes its verdict to `verification.json`.
+
+| Suite subdirectory | Comparison |
+| --- | --- |
+| `turnover` | Hospital-local allocation versus regional CCN at low, near-critical and overloaded demand |
+| `snf_choice` | Basic CCN versus CCN that preserves harder-to-replace beds by changing same-round destinations |
+| `rolling` | Current-round CCN versus 48-hour sampled lookahead under the same modeled confirmation and willingness rules |
+| `rolling_arrivals` | Current-round CCN, fixed 48-hour forecasts and sampled 48-hour forecasts under original and afternoon-concentrated arrivals |
+
+The near-critical reference means are 13.46 versus 7.22 hours for Local and
+basic CCN. Same-round destination choice has a 3.50-hour mean under the
+immediate acceptance assumption. The rolling comparison uses its own common
+confirmation rules and a current-round CCN reference of 5.11 hours.
+
+The input files in [`nyc_data/brooklyn_2024/`](nyc_data/brooklyn_2024/) record
+the public sources, modeled candidate geography and expected results. The
+observed 55.33 hospital discharges per day include discharges to any SNF.
+Modeling how many reach the study network and how many operating beds are
+available requires assumptions. The load levels (65%, 92% and 112% of the
+modeled sustained throughput bound) are experiment settings. The outcomes
+are simulated ready-to-admission waits.
+
 ### Interactive scenario lab
 
 Get the latest `main` branch from GitHub. Either choose **Code → Download ZIP**
@@ -184,7 +219,7 @@ five-patient draft does not replace the larger initial example.
 | Larger two-week cohort | 8 | 240 | 12 | 72 | 336 |
 | Legacy FIFO reference | 2 | 5 | 3 | 5 | 72 |
 
-The generator supports up to **500 patients, 500 beds, 40 hospitals, and 40 SNFs**.
+The generator supports up to **1,000 patients, 600 beds, 40 hospitals, and 40 SNFs**.
 Counts, arrival-generation span, and random seed are configurable. Seeds reproduce
 inputs, not an assumed benefit. Generated patients have at least one compatible
 bed if any beds exist; they can still wait because that bed is occupied. Empty

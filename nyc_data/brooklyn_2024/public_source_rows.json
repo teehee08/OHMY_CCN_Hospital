@@ -1,0 +1,2053 @@
+{
+  "sparcs": [
+    {
+      "permanent_facility_id": "001286",
+      "patient_disposition": "Another Type Not Listed",
+      "discharge_count": "50"
+    },
+    {
+      "permanent_facility_id": "001286",
+      "patient_disposition": "Cancer Center or Childrens Hospital",
+      "discharge_count": "1"
+    },
+    {
+      "permanent_facility_id": "001286",
+      "patient_disposition": "Court/Law Enforcement",
+      "discharge_count": "54"
+    },
+    {
+      "permanent_facility_id": "001286",
+      "patient_disposition": "Expired",
+      "discharge_count": "629"
+    },
+    {
+      "permanent_facility_id": "001286",
+      "patient_disposition": "Facility w/ Custodial/Supportive Care",
+      "discharge_count": "5"
+    },
+    {
+      "permanent_facility_id": "001286",
+      "patient_disposition": "Home or Self Care",
+      "discharge_count": "9481"
+    },
+    {
+      "permanent_facility_id": "001286",
+      "patient_disposition": "Home w/ Home Health Services",
+      "discharge_count": "1482"
+    },
+    {
+      "permanent_facility_id": "001286",
+      "patient_disposition": "Hospice - Home",
+      "discharge_count": "66"
+    },
+    {
+      "permanent_facility_id": "001286",
+      "patient_disposition": "Inpatient Rehabilitation Facility",
+      "discharge_count": "243"
+    },
+    {
+      "permanent_facility_id": "001286",
+      "patient_disposition": "Left Against Medical Advice",
+      "discharge_count": "1050"
+    },
+    {
+      "permanent_facility_id": "001286",
+      "patient_disposition": "Psychiatric Hospital or Unit of Hosp",
+      "discharge_count": "71"
+    },
+    {
+      "permanent_facility_id": "001286",
+      "patient_disposition": "Short-term Hospital",
+      "discharge_count": "208"
+    },
+    {
+      "permanent_facility_id": "001286",
+      "patient_disposition": "Skilled Nursing Home",
+      "discharge_count": "1742"
+    },
+    {
+      "permanent_facility_id": "001288",
+      "patient_disposition": "Expired",
+      "discharge_count": "252"
+    },
+    {
+      "permanent_facility_id": "001288",
+      "patient_disposition": "Facility w/ Custodial/Supportive Care",
+      "discharge_count": "3"
+    },
+    {
+      "permanent_facility_id": "001288",
+      "patient_disposition": "Federal Health Care Facility",
+      "discharge_count": "16"
+    },
+    {
+      "permanent_facility_id": "001288",
+      "patient_disposition": "Home or Self Care",
+      "discharge_count": "8033"
+    },
+    {
+      "permanent_facility_id": "001288",
+      "patient_disposition": "Home w/ Home Health Services",
+      "discharge_count": "671"
+    },
+    {
+      "permanent_facility_id": "001288",
+      "patient_disposition": "Hospice - Home",
+      "discharge_count": "20"
+    },
+    {
+      "permanent_facility_id": "001288",
+      "patient_disposition": "Hospice - Medical Facility",
+      "discharge_count": "33"
+    },
+    {
+      "permanent_facility_id": "001288",
+      "patient_disposition": "Inpatient Rehabilitation Facility",
+      "discharge_count": "89"
+    },
+    {
+      "permanent_facility_id": "001288",
+      "patient_disposition": "Left Against Medical Advice",
+      "discharge_count": "915"
+    },
+    {
+      "permanent_facility_id": "001288",
+      "patient_disposition": "Medicare Cert Long Term Care Hospital",
+      "discharge_count": "4"
+    },
+    {
+      "permanent_facility_id": "001288",
+      "patient_disposition": "Psychiatric Hospital or Unit of Hosp",
+      "discharge_count": "7"
+    },
+    {
+      "permanent_facility_id": "001288",
+      "patient_disposition": "Short-term Hospital",
+      "discharge_count": "222"
+    },
+    {
+      "permanent_facility_id": "001288",
+      "patient_disposition": "Skilled Nursing Home",
+      "discharge_count": "1089"
+    },
+    {
+      "permanent_facility_id": "001293",
+      "patient_disposition": "Another Type Not Listed",
+      "discharge_count": "5"
+    },
+    {
+      "permanent_facility_id": "001293",
+      "patient_disposition": "Expired",
+      "discharge_count": "227"
+    },
+    {
+      "permanent_facility_id": "001293",
+      "patient_disposition": "Home or Self Care",
+      "discharge_count": "1886"
+    },
+    {
+      "permanent_facility_id": "001293",
+      "patient_disposition": "Home w/ Home Health Services",
+      "discharge_count": "1803"
+    },
+    {
+      "permanent_facility_id": "001293",
+      "patient_disposition": "Hospice - Home",
+      "discharge_count": "23"
+    },
+    {
+      "permanent_facility_id": "001293",
+      "patient_disposition": "Hospice - Medical Facility",
+      "discharge_count": "6"
+    },
+    {
+      "permanent_facility_id": "001293",
+      "patient_disposition": "Inpatient Rehabilitation Facility",
+      "discharge_count": "8"
+    },
+    {
+      "permanent_facility_id": "001293",
+      "patient_disposition": "Left Against Medical Advice",
+      "discharge_count": "290"
+    },
+    {
+      "permanent_facility_id": "001293",
+      "patient_disposition": "Medicare Cert Long Term Care Hospital",
+      "discharge_count": "2"
+    },
+    {
+      "permanent_facility_id": "001293",
+      "patient_disposition": "Psychiatric Hospital or Unit of Hosp",
+      "discharge_count": "1"
+    },
+    {
+      "permanent_facility_id": "001293",
+      "patient_disposition": "Short-term Hospital",
+      "discharge_count": "247"
+    },
+    {
+      "permanent_facility_id": "001293",
+      "patient_disposition": "Skilled Nursing Home",
+      "discharge_count": "1520"
+    },
+    {
+      "permanent_facility_id": "001294",
+      "patient_disposition": "Another Type Not Listed",
+      "discharge_count": "5"
+    },
+    {
+      "permanent_facility_id": "001294",
+      "patient_disposition": "Court/Law Enforcement",
+      "discharge_count": "4"
+    },
+    {
+      "permanent_facility_id": "001294",
+      "patient_disposition": "Expired",
+      "discharge_count": "521"
+    },
+    {
+      "permanent_facility_id": "001294",
+      "patient_disposition": "Facility w/ Custodial/Supportive Care",
+      "discharge_count": "138"
+    },
+    {
+      "permanent_facility_id": "001294",
+      "patient_disposition": "Home or Self Care",
+      "discharge_count": "7943"
+    },
+    {
+      "permanent_facility_id": "001294",
+      "patient_disposition": "Home w/ Home Health Services",
+      "discharge_count": "2362"
+    },
+    {
+      "permanent_facility_id": "001294",
+      "patient_disposition": "Hospice - Home",
+      "discharge_count": "68"
+    },
+    {
+      "permanent_facility_id": "001294",
+      "patient_disposition": "Hospice - Medical Facility",
+      "discharge_count": "62"
+    },
+    {
+      "permanent_facility_id": "001294",
+      "patient_disposition": "Inpatient Rehabilitation Facility",
+      "discharge_count": "39"
+    },
+    {
+      "permanent_facility_id": "001294",
+      "patient_disposition": "Left Against Medical Advice",
+      "discharge_count": "749"
+    },
+    {
+      "permanent_facility_id": "001294",
+      "patient_disposition": "Medicaid Cert Nursing Facility",
+      "discharge_count": "1"
+    },
+    {
+      "permanent_facility_id": "001294",
+      "patient_disposition": "Medicare Cert Long Term Care Hospital",
+      "discharge_count": "47"
+    },
+    {
+      "permanent_facility_id": "001294",
+      "patient_disposition": "Psychiatric Hospital or Unit of Hosp",
+      "discharge_count": "62"
+    },
+    {
+      "permanent_facility_id": "001294",
+      "patient_disposition": "Short-term Hospital",
+      "discharge_count": "373"
+    },
+    {
+      "permanent_facility_id": "001294",
+      "patient_disposition": "Skilled Nursing Home",
+      "discharge_count": "1743"
+    },
+    {
+      "permanent_facility_id": "001301",
+      "patient_disposition": "Another Type Not Listed",
+      "discharge_count": "17"
+    },
+    {
+      "permanent_facility_id": "001301",
+      "patient_disposition": "Court/Law Enforcement",
+      "discharge_count": "20"
+    },
+    {
+      "permanent_facility_id": "001301",
+      "patient_disposition": "Expired",
+      "discharge_count": "476"
+    },
+    {
+      "permanent_facility_id": "001301",
+      "patient_disposition": "Facility w/ Custodial/Supportive Care",
+      "discharge_count": "3"
+    },
+    {
+      "permanent_facility_id": "001301",
+      "patient_disposition": "Federal Health Care Facility",
+      "discharge_count": "1"
+    },
+    {
+      "permanent_facility_id": "001301",
+      "patient_disposition": "Home or Self Care",
+      "discharge_count": "12213"
+    },
+    {
+      "permanent_facility_id": "001301",
+      "patient_disposition": "Home w/ Home Health Services",
+      "discharge_count": "2419"
+    },
+    {
+      "permanent_facility_id": "001301",
+      "patient_disposition": "Hospice - Home",
+      "discharge_count": "16"
+    },
+    {
+      "permanent_facility_id": "001301",
+      "patient_disposition": "Hospice - Medical Facility",
+      "discharge_count": "8"
+    },
+    {
+      "permanent_facility_id": "001301",
+      "patient_disposition": "Inpatient Rehabilitation Facility",
+      "discharge_count": "384"
+    },
+    {
+      "permanent_facility_id": "001301",
+      "patient_disposition": "Left Against Medical Advice",
+      "discharge_count": "976"
+    },
+    {
+      "permanent_facility_id": "001301",
+      "patient_disposition": "Medicaid Cert Nursing Facility",
+      "discharge_count": "2"
+    },
+    {
+      "permanent_facility_id": "001301",
+      "patient_disposition": "Medicare Cert Long Term Care Hospital",
+      "discharge_count": "19"
+    },
+    {
+      "permanent_facility_id": "001301",
+      "patient_disposition": "Psychiatric Hospital or Unit of Hosp",
+      "discharge_count": "132"
+    },
+    {
+      "permanent_facility_id": "001301",
+      "patient_disposition": "Short-term Hospital",
+      "discharge_count": "745"
+    },
+    {
+      "permanent_facility_id": "001301",
+      "patient_disposition": "Skilled Nursing Home",
+      "discharge_count": "1494"
+    },
+    {
+      "permanent_facility_id": "001304",
+      "patient_disposition": "Another Type Not Listed",
+      "discharge_count": "15"
+    },
+    {
+      "permanent_facility_id": "001304",
+      "patient_disposition": "Court/Law Enforcement",
+      "discharge_count": "52"
+    },
+    {
+      "permanent_facility_id": "001304",
+      "patient_disposition": "Expired",
+      "discharge_count": "233"
+    },
+    {
+      "permanent_facility_id": "001304",
+      "patient_disposition": "Facility w/ Custodial/Supportive Care",
+      "discharge_count": "18"
+    },
+    {
+      "permanent_facility_id": "001304",
+      "patient_disposition": "Federal Health Care Facility",
+      "discharge_count": "2"
+    },
+    {
+      "permanent_facility_id": "001304",
+      "patient_disposition": "Home or Self Care",
+      "discharge_count": "20303"
+    },
+    {
+      "permanent_facility_id": "001304",
+      "patient_disposition": "Home w/ Home Health Services",
+      "discharge_count": "4929"
+    },
+    {
+      "permanent_facility_id": "001304",
+      "patient_disposition": "Hospice - Home",
+      "discharge_count": "135"
+    },
+    {
+      "permanent_facility_id": "001304",
+      "patient_disposition": "Hospice - Medical Facility",
+      "discharge_count": "300"
+    },
+    {
+      "permanent_facility_id": "001304",
+      "patient_disposition": "Inpatient Rehabilitation Facility",
+      "discharge_count": "484"
+    },
+    {
+      "permanent_facility_id": "001304",
+      "patient_disposition": "Left Against Medical Advice",
+      "discharge_count": "587"
+    },
+    {
+      "permanent_facility_id": "001304",
+      "patient_disposition": "Medicare Cert Long Term Care Hospital",
+      "discharge_count": "26"
+    },
+    {
+      "permanent_facility_id": "001304",
+      "patient_disposition": "Psychiatric Hospital or Unit of Hosp",
+      "discharge_count": "106"
+    },
+    {
+      "permanent_facility_id": "001304",
+      "patient_disposition": "Short-term Hospital",
+      "discharge_count": "80"
+    },
+    {
+      "permanent_facility_id": "001304",
+      "patient_disposition": "Skilled Nursing Home",
+      "discharge_count": "2893"
+    },
+    {
+      "permanent_facility_id": "001305",
+      "patient_disposition": "Cancer Center or Childrens Hospital",
+      "discharge_count": "118"
+    },
+    {
+      "permanent_facility_id": "001305",
+      "patient_disposition": "Expired",
+      "discharge_count": "1011"
+    },
+    {
+      "permanent_facility_id": "001305",
+      "patient_disposition": "Home or Self Care",
+      "discharge_count": "22049"
+    },
+    {
+      "permanent_facility_id": "001305",
+      "patient_disposition": "Home w/ Home Health Services",
+      "discharge_count": "4101"
+    },
+    {
+      "permanent_facility_id": "001305",
+      "patient_disposition": "Hospice - Home",
+      "discharge_count": "103"
+    },
+    {
+      "permanent_facility_id": "001305",
+      "patient_disposition": "Hospice - Medical Facility",
+      "discharge_count": "145"
+    },
+    {
+      "permanent_facility_id": "001305",
+      "patient_disposition": "Inpatient Rehabilitation Facility",
+      "discharge_count": "237"
+    },
+    {
+      "permanent_facility_id": "001305",
+      "patient_disposition": "Left Against Medical Advice",
+      "discharge_count": "711"
+    },
+    {
+      "permanent_facility_id": "001305",
+      "patient_disposition": "Medicare Cert Long Term Care Hospital",
+      "discharge_count": "40"
+    },
+    {
+      "permanent_facility_id": "001305",
+      "patient_disposition": "Short-term Hospital",
+      "discharge_count": "176"
+    },
+    {
+      "permanent_facility_id": "001305",
+      "patient_disposition": "Skilled Nursing Home",
+      "discharge_count": "3794"
+    },
+    {
+      "permanent_facility_id": "001306",
+      "patient_disposition": "Another Type Not Listed",
+      "discharge_count": "15"
+    },
+    {
+      "permanent_facility_id": "001306",
+      "patient_disposition": "Cancer Center or Childrens Hospital",
+      "discharge_count": "4"
+    },
+    {
+      "permanent_facility_id": "001306",
+      "patient_disposition": "Court/Law Enforcement",
+      "discharge_count": "7"
+    },
+    {
+      "permanent_facility_id": "001306",
+      "patient_disposition": "Critical Access Hospital",
+      "discharge_count": "1"
+    },
+    {
+      "permanent_facility_id": "001306",
+      "patient_disposition": "Expired",
+      "discharge_count": "547"
+    },
+    {
+      "permanent_facility_id": "001306",
+      "patient_disposition": "Facility w/ Custodial/Supportive Care",
+      "discharge_count": "87"
+    },
+    {
+      "permanent_facility_id": "001306",
+      "patient_disposition": "Federal Health Care Facility",
+      "discharge_count": "1"
+    },
+    {
+      "permanent_facility_id": "001306",
+      "patient_disposition": "Home or Self Care",
+      "discharge_count": "18372"
+    },
+    {
+      "permanent_facility_id": "001306",
+      "patient_disposition": "Home w/ Home Health Services",
+      "discharge_count": "5454"
+    },
+    {
+      "permanent_facility_id": "001306",
+      "patient_disposition": "Hospice - Home",
+      "discharge_count": "137"
+    },
+    {
+      "permanent_facility_id": "001306",
+      "patient_disposition": "Hospice - Medical Facility",
+      "discharge_count": "190"
+    },
+    {
+      "permanent_facility_id": "001306",
+      "patient_disposition": "Inpatient Rehabilitation Facility",
+      "discharge_count": "394"
+    },
+    {
+      "permanent_facility_id": "001306",
+      "patient_disposition": "Left Against Medical Advice",
+      "discharge_count": "566"
+    },
+    {
+      "permanent_facility_id": "001306",
+      "patient_disposition": "Medicaid Cert Nursing Facility",
+      "discharge_count": "262"
+    },
+    {
+      "permanent_facility_id": "001306",
+      "patient_disposition": "Medicare Cert Long Term Care Hospital",
+      "discharge_count": "63"
+    },
+    {
+      "permanent_facility_id": "001306",
+      "patient_disposition": "Psychiatric Hospital or Unit of Hosp",
+      "discharge_count": "175"
+    },
+    {
+      "permanent_facility_id": "001306",
+      "patient_disposition": "Short-term Hospital",
+      "discharge_count": "114"
+    },
+    {
+      "permanent_facility_id": "001306",
+      "patient_disposition": "Skilled Nursing Home",
+      "discharge_count": "2472"
+    },
+    {
+      "permanent_facility_id": "001309",
+      "patient_disposition": "Another Type Not Listed",
+      "discharge_count": "45"
+    },
+    {
+      "permanent_facility_id": "001309",
+      "patient_disposition": "Court/Law Enforcement",
+      "discharge_count": "6"
+    },
+    {
+      "permanent_facility_id": "001309",
+      "patient_disposition": "Expired",
+      "discharge_count": "146"
+    },
+    {
+      "permanent_facility_id": "001309",
+      "patient_disposition": "Facility w/ Custodial/Supportive Care",
+      "discharge_count": "8"
+    },
+    {
+      "permanent_facility_id": "001309",
+      "patient_disposition": "Home or Self Care",
+      "discharge_count": "3651"
+    },
+    {
+      "permanent_facility_id": "001309",
+      "patient_disposition": "Home w/ Home Health Services",
+      "discharge_count": "147"
+    },
+    {
+      "permanent_facility_id": "001309",
+      "patient_disposition": "Hospice - Home",
+      "discharge_count": "4"
+    },
+    {
+      "permanent_facility_id": "001309",
+      "patient_disposition": "Inpatient Rehabilitation Facility",
+      "discharge_count": "204"
+    },
+    {
+      "permanent_facility_id": "001309",
+      "patient_disposition": "Left Against Medical Advice",
+      "discharge_count": "577"
+    },
+    {
+      "permanent_facility_id": "001309",
+      "patient_disposition": "Psychiatric Hospital or Unit of Hosp",
+      "discharge_count": "62"
+    },
+    {
+      "permanent_facility_id": "001309",
+      "patient_disposition": "Short-term Hospital",
+      "discharge_count": "60"
+    },
+    {
+      "permanent_facility_id": "001309",
+      "patient_disposition": "Skilled Nursing Home",
+      "discharge_count": "549"
+    },
+    {
+      "permanent_facility_id": "001318",
+      "patient_disposition": "Another Type Not Listed",
+      "discharge_count": "13"
+    },
+    {
+      "permanent_facility_id": "001318",
+      "patient_disposition": "Cancer Center or Childrens Hospital",
+      "discharge_count": "3"
+    },
+    {
+      "permanent_facility_id": "001318",
+      "patient_disposition": "Expired",
+      "discharge_count": "187"
+    },
+    {
+      "permanent_facility_id": "001318",
+      "patient_disposition": "Federal Health Care Facility",
+      "discharge_count": "6"
+    },
+    {
+      "permanent_facility_id": "001318",
+      "patient_disposition": "Home or Self Care",
+      "discharge_count": "8673"
+    },
+    {
+      "permanent_facility_id": "001318",
+      "patient_disposition": "Home w/ Home Health Services",
+      "discharge_count": "1280"
+    },
+    {
+      "permanent_facility_id": "001318",
+      "patient_disposition": "Hospice - Home",
+      "discharge_count": "37"
+    },
+    {
+      "permanent_facility_id": "001318",
+      "patient_disposition": "Hospice - Medical Facility",
+      "discharge_count": "69"
+    },
+    {
+      "permanent_facility_id": "001318",
+      "patient_disposition": "Inpatient Rehabilitation Facility",
+      "discharge_count": "102"
+    },
+    {
+      "permanent_facility_id": "001318",
+      "patient_disposition": "Left Against Medical Advice",
+      "discharge_count": "629"
+    },
+    {
+      "permanent_facility_id": "001318",
+      "patient_disposition": "Medicare Cert Long Term Care Hospital",
+      "discharge_count": "15"
+    },
+    {
+      "permanent_facility_id": "001318",
+      "patient_disposition": "Psychiatric Hospital or Unit of Hosp",
+      "discharge_count": "1"
+    },
+    {
+      "permanent_facility_id": "001318",
+      "patient_disposition": "Short-term Hospital",
+      "discharge_count": "158"
+    },
+    {
+      "permanent_facility_id": "001318",
+      "patient_disposition": "Skilled Nursing Home",
+      "discharge_count": "536"
+    },
+    {
+      "permanent_facility_id": "001320",
+      "patient_disposition": "Expired",
+      "discharge_count": "205"
+    },
+    {
+      "permanent_facility_id": "001320",
+      "patient_disposition": "Facility w/ Custodial/Supportive Care",
+      "discharge_count": "4"
+    },
+    {
+      "permanent_facility_id": "001320",
+      "patient_disposition": "Home or Self Care",
+      "discharge_count": "4157"
+    },
+    {
+      "permanent_facility_id": "001320",
+      "patient_disposition": "Home w/ Home Health Services",
+      "discharge_count": "1682"
+    },
+    {
+      "permanent_facility_id": "001320",
+      "patient_disposition": "Hospice - Home",
+      "discharge_count": "49"
+    },
+    {
+      "permanent_facility_id": "001320",
+      "patient_disposition": "Hospice - Medical Facility",
+      "discharge_count": "6"
+    },
+    {
+      "permanent_facility_id": "001320",
+      "patient_disposition": "Inpatient Rehabilitation Facility",
+      "discharge_count": "73"
+    },
+    {
+      "permanent_facility_id": "001320",
+      "patient_disposition": "Left Against Medical Advice",
+      "discharge_count": "355"
+    },
+    {
+      "permanent_facility_id": "001320",
+      "patient_disposition": "Psychiatric Hospital or Unit of Hosp",
+      "discharge_count": "8"
+    },
+    {
+      "permanent_facility_id": "001320",
+      "patient_disposition": "Short-term Hospital",
+      "discharge_count": "119"
+    },
+    {
+      "permanent_facility_id": "001320",
+      "patient_disposition": "Skilled Nursing Home",
+      "discharge_count": "613"
+    },
+    {
+      "permanent_facility_id": "001324",
+      "patient_disposition": "Another Type Not Listed",
+      "discharge_count": "17"
+    },
+    {
+      "permanent_facility_id": "001324",
+      "patient_disposition": "Cancer Center or Childrens Hospital",
+      "discharge_count": "1"
+    },
+    {
+      "permanent_facility_id": "001324",
+      "patient_disposition": "Court/Law Enforcement",
+      "discharge_count": "1"
+    },
+    {
+      "permanent_facility_id": "001324",
+      "patient_disposition": "Expired",
+      "discharge_count": "286"
+    },
+    {
+      "permanent_facility_id": "001324",
+      "patient_disposition": "Facility w/ Custodial/Supportive Care",
+      "discharge_count": "85"
+    },
+    {
+      "permanent_facility_id": "001324",
+      "patient_disposition": "Home or Self Care",
+      "discharge_count": "4335"
+    },
+    {
+      "permanent_facility_id": "001324",
+      "patient_disposition": "Home w/ Home Health Services",
+      "discharge_count": "2177"
+    },
+    {
+      "permanent_facility_id": "001324",
+      "patient_disposition": "Hospice - Home",
+      "discharge_count": "74"
+    },
+    {
+      "permanent_facility_id": "001324",
+      "patient_disposition": "Hospice - Medical Facility",
+      "discharge_count": "75"
+    },
+    {
+      "permanent_facility_id": "001324",
+      "patient_disposition": "Inpatient Rehabilitation Facility",
+      "discharge_count": "77"
+    },
+    {
+      "permanent_facility_id": "001324",
+      "patient_disposition": "Left Against Medical Advice",
+      "discharge_count": "389"
+    },
+    {
+      "permanent_facility_id": "001324",
+      "patient_disposition": "Medicare Cert Long Term Care Hospital",
+      "discharge_count": "25"
+    },
+    {
+      "permanent_facility_id": "001324",
+      "patient_disposition": "Psychiatric Hospital or Unit of Hosp",
+      "discharge_count": "7"
+    },
+    {
+      "permanent_facility_id": "001324",
+      "patient_disposition": "Short-term Hospital",
+      "discharge_count": "507"
+    },
+    {
+      "permanent_facility_id": "001324",
+      "patient_disposition": "Skilled Nursing Home",
+      "discharge_count": "1408"
+    },
+    {
+      "permanent_facility_id": "001692",
+      "patient_disposition": "Another Type Not Listed",
+      "discharge_count": "2"
+    },
+    {
+      "permanent_facility_id": "001692",
+      "patient_disposition": "Court/Law Enforcement",
+      "discharge_count": "17"
+    },
+    {
+      "permanent_facility_id": "001692",
+      "patient_disposition": "Expired",
+      "discharge_count": "154"
+    },
+    {
+      "permanent_facility_id": "001692",
+      "patient_disposition": "Facility w/ Custodial/Supportive Care",
+      "discharge_count": "4"
+    },
+    {
+      "permanent_facility_id": "001692",
+      "patient_disposition": "Home or Self Care",
+      "discharge_count": "6635"
+    },
+    {
+      "permanent_facility_id": "001692",
+      "patient_disposition": "Home w/ Home Health Services",
+      "discharge_count": "1121"
+    },
+    {
+      "permanent_facility_id": "001692",
+      "patient_disposition": "Hospice - Home",
+      "discharge_count": "14"
+    },
+    {
+      "permanent_facility_id": "001692",
+      "patient_disposition": "Hospice - Medical Facility",
+      "discharge_count": "9"
+    },
+    {
+      "permanent_facility_id": "001692",
+      "patient_disposition": "Inpatient Rehabilitation Facility",
+      "discharge_count": "27"
+    },
+    {
+      "permanent_facility_id": "001692",
+      "patient_disposition": "Left Against Medical Advice",
+      "discharge_count": "439"
+    },
+    {
+      "permanent_facility_id": "001692",
+      "patient_disposition": "Medicare Cert Long Term Care Hospital",
+      "discharge_count": "4"
+    },
+    {
+      "permanent_facility_id": "001692",
+      "patient_disposition": "Psychiatric Hospital or Unit of Hosp",
+      "discharge_count": "82"
+    },
+    {
+      "permanent_facility_id": "001692",
+      "patient_disposition": "Short-term Hospital",
+      "discharge_count": "365"
+    },
+    {
+      "permanent_facility_id": "001692",
+      "patient_disposition": "Skilled Nursing Home",
+      "discharge_count": "397"
+    }
+  ],
+  "hcris": {
+    "335070": {
+      "Provider CCN": "335070",
+      "Fiscal Year Begin Date": "01/01/2024",
+      "Fiscal Year End Date": "12/31/2024",
+      "SNF Average Length of Stay Total": "",
+      "SNF Admissions Total": "",
+      "SNF Discharges Total": "",
+      "Total Days Total": "83447",
+      "Total Bed Days Available": "87840",
+      "SNF Bed Days Available": "87840",
+      "SNF Number of Beds": "240"
+    },
+    "335178": {
+      "Provider CCN": "335178",
+      "Fiscal Year Begin Date": "01/01/2024",
+      "Fiscal Year End Date": "12/31/2024",
+      "SNF Average Length of Stay Total": "120.18",
+      "SNF Admissions Total": "845",
+      "SNF Discharges Total": "826",
+      "Total Days Total": "99270",
+      "Total Bed Days Available": "102846",
+      "SNF Bed Days Available": "102846",
+      "SNF Number of Beds": "281"
+    },
+    "335470": {
+      "Provider CCN": "335470",
+      "Fiscal Year Begin Date": "01/01/2024",
+      "Fiscal Year End Date": "12/31/2024",
+      "SNF Average Length of Stay Total": "92.02",
+      "SNF Admissions Total": "1899",
+      "SNF Discharges Total": "1923",
+      "Total Days Total": "176959",
+      "Total Bed Days Available": "184464",
+      "SNF Bed Days Available": "184464",
+      "SNF Number of Beds": "504"
+    },
+    "335131": {
+      "Provider CCN": "335131",
+      "Fiscal Year Begin Date": "01/01/2024",
+      "Fiscal Year End Date": "12/31/2024",
+      "SNF Average Length of Stay Total": "557.39",
+      "SNF Admissions Total": "83",
+      "SNF Discharges Total": "83",
+      "Total Days Total": "46263",
+      "Total Bed Days Available": "54168",
+      "SNF Bed Days Available": "54168",
+      "SNF Number of Beds": "148"
+    },
+    "335545": {
+      "Provider CCN": "335545",
+      "Fiscal Year Begin Date": "01/01/2024",
+      "Fiscal Year End Date": "12/31/2024",
+      "SNF Average Length of Stay Total": "282.71",
+      "SNF Admissions Total": "317",
+      "SNF Discharges Total": "342",
+      "Total Days Total": "96687",
+      "Total Bed Days Available": "99186",
+      "SNF Bed Days Available": "99186",
+      "SNF Number of Beds": "271"
+    },
+    "335626": {
+      "Provider CCN": "335626",
+      "Fiscal Year Begin Date": "01/01/2024",
+      "Fiscal Year End Date": "12/31/2024",
+      "SNF Average Length of Stay Total": "759.73",
+      "SNF Admissions Total": "102",
+      "SNF Discharges Total": "93",
+      "Total Days Total": "70655",
+      "Total Bed Days Available": "73200",
+      "SNF Bed Days Available": "73200",
+      "SNF Number of Beds": "200"
+    },
+    "335637": {
+      "Provider CCN": "335637",
+      "Fiscal Year Begin Date": "01/01/2024",
+      "Fiscal Year End Date": "12/31/2024",
+      "SNF Average Length of Stay Total": "141.41",
+      "SNF Admissions Total": "355",
+      "SNF Discharges Total": "355",
+      "Total Days Total": "50201",
+      "Total Bed Days Available": "51240",
+      "SNF Bed Days Available": "51240",
+      "SNF Number of Beds": "140"
+    },
+    "335748": {
+      "Provider CCN": "335748",
+      "Fiscal Year Begin Date": "01/01/2024",
+      "Fiscal Year End Date": "12/31/2024",
+      "SNF Average Length of Stay Total": "177.56",
+      "SNF Admissions Total": "388",
+      "SNF Discharges Total": "359",
+      "Total Days Total": "63745",
+      "Total Bed Days Available": "73200",
+      "SNF Bed Days Available": "73200",
+      "SNF Number of Beds": "200"
+    },
+    "335538": {
+      "Provider CCN": "335538",
+      "Fiscal Year Begin Date": "01/01/2024",
+      "Fiscal Year End Date": "12/31/2024",
+      "SNF Average Length of Stay Total": "207.91",
+      "SNF Admissions Total": "232",
+      "SNF Discharges Total": "235",
+      "Total Days Total": "48859",
+      "Total Bed Days Available": "51240",
+      "SNF Bed Days Available": "51240",
+      "SNF Number of Beds": "140"
+    },
+    "335653": {
+      "Provider CCN": "335653",
+      "Fiscal Year Begin Date": "01/01/2024",
+      "Fiscal Year End Date": "12/31/2024",
+      "SNF Average Length of Stay Total": "109.82",
+      "SNF Admissions Total": "1422",
+      "SNF Discharges Total": "1419",
+      "Total Days Total": "155834",
+      "Total Bed Days Available": "159576",
+      "SNF Bed Days Available": "159576",
+      "SNF Number of Beds": "436"
+    },
+    "335703": {
+      "Provider CCN": "335703",
+      "Fiscal Year Begin Date": "01/01/2024",
+      "Fiscal Year End Date": "12/31/2024",
+      "SNF Average Length of Stay Total": "173.96",
+      "SNF Admissions Total": "463",
+      "SNF Discharges Total": "457",
+      "Total Days Total": "79502",
+      "Total Bed Days Available": "82350",
+      "SNF Bed Days Available": "82350",
+      "SNF Number of Beds": "225"
+    },
+    "335537": {
+      "Provider CCN": "335537",
+      "Fiscal Year Begin Date": "01/01/2024",
+      "Fiscal Year End Date": "12/31/2024",
+      "SNF Average Length of Stay Total": "242.09",
+      "SNF Admissions Total": "664",
+      "SNF Discharges Total": "673",
+      "Total Days Total": "162925",
+      "Total Bed Days Available": "170556",
+      "SNF Bed Days Available": "170556",
+      "SNF Number of Beds": "466"
+    },
+    "335288": {
+      "Provider CCN": "335288",
+      "Fiscal Year Begin Date": "01/01/2024",
+      "Fiscal Year End Date": "12/31/2024",
+      "SNF Average Length of Stay Total": "103.26",
+      "SNF Admissions Total": "1031",
+      "SNF Discharges Total": "1017",
+      "Total Days Total": "105017",
+      "Total Bed Days Available": "366",
+      "SNF Bed Days Available": "366",
+      "SNF Number of Beds": "320"
+    },
+    "335523": {
+      "Provider CCN": "335523",
+      "Fiscal Year Begin Date": "01/01/2024",
+      "Fiscal Year End Date": "12/31/2024",
+      "SNF Average Length of Stay Total": "104.62",
+      "SNF Admissions Total": "427",
+      "SNF Discharges Total": "442",
+      "Total Days Total": "46240",
+      "Total Bed Days Available": "49410",
+      "SNF Bed Days Available": "49410",
+      "SNF Number of Beds": "135"
+    },
+    "335516": {
+      "Provider CCN": "335516",
+      "Fiscal Year Begin Date": "01/01/2024",
+      "Fiscal Year End Date": "12/31/2024",
+      "SNF Average Length of Stay Total": "134.43",
+      "SNF Admissions Total": "1030",
+      "SNF Discharges Total": "1062",
+      "Total Days Total": "142768",
+      "Total Bed Days Available": "146400",
+      "SNF Bed Days Available": "146400",
+      "SNF Number of Beds": "400"
+    },
+    "335513": {
+      "Provider CCN": "335513",
+      "Fiscal Year Begin Date": "01/01/2024",
+      "Fiscal Year End Date": "12/31/2024",
+      "SNF Average Length of Stay Total": "205.32",
+      "SNF Admissions Total": "642",
+      "SNF Discharges Total": "625",
+      "Total Days Total": "128327",
+      "Total Bed Days Available": "131760",
+      "SNF Bed Days Available": "131760",
+      "SNF Number of Beds": "360"
+    },
+    "335720": {
+      "Provider CCN": "335720",
+      "Fiscal Year Begin Date": "01/01/2024",
+      "Fiscal Year End Date": "12/31/2024",
+      "SNF Average Length of Stay Total": "176.1",
+      "SNF Admissions Total": "799",
+      "SNF Discharges Total": "773",
+      "Total Days Total": "136125",
+      "Total Bed Days Available": "139080",
+      "SNF Bed Days Available": "139080",
+      "SNF Number of Beds": "380"
+    },
+    "335290": {
+      "Provider CCN": "335290",
+      "Fiscal Year Begin Date": "01/01/2024",
+      "Fiscal Year End Date": "12/31/2024",
+      "SNF Average Length of Stay Total": "105.58",
+      "SNF Admissions Total": "627",
+      "SNF Discharges Total": "627",
+      "Total Days Total": "66201",
+      "Total Bed Days Available": "69174",
+      "SNF Bed Days Available": "69174",
+      "SNF Number of Beds": "189"
+    },
+    "335673": {
+      "Provider CCN": "335673",
+      "Fiscal Year Begin Date": "01/01/2024",
+      "Fiscal Year End Date": "12/31/2024",
+      "SNF Average Length of Stay Total": "119.01",
+      "SNF Admissions Total": "722",
+      "SNF Discharges Total": "677",
+      "Total Days Total": "93776",
+      "Total Bed Days Available": "98820",
+      "SNF Bed Days Available": "98820",
+      "SNF Number of Beds": "270"
+    },
+    "335163": {
+      "Provider CCN": "335163",
+      "Fiscal Year Begin Date": "01/01/2024",
+      "Fiscal Year End Date": "12/31/2024",
+      "SNF Average Length of Stay Total": "354.3",
+      "SNF Admissions Total": "189",
+      "SNF Discharges Total": "211",
+      "Total Days Total": "74757",
+      "Total Bed Days Available": "86010",
+      "SNF Bed Days Available": "86010",
+      "SNF Number of Beds": "235"
+    },
+    "335656": {
+      "Provider CCN": "335656",
+      "Fiscal Year Begin Date": "01/01/2024",
+      "Fiscal Year End Date": "12/31/2024",
+      "SNF Average Length of Stay Total": "95.61",
+      "SNF Admissions Total": "906",
+      "SNF Discharges Total": "879",
+      "Total Days Total": "84039",
+      "Total Bed Days Available": "87840",
+      "SNF Bed Days Available": "87840",
+      "SNF Number of Beds": "240"
+    },
+    "335805": {
+      "Provider CCN": "335805",
+      "Fiscal Year Begin Date": "07/01/2024",
+      "Fiscal Year End Date": "06/30/2025",
+      "SNF Average Length of Stay Total": "194.41",
+      "SNF Admissions Total": "584",
+      "SNF Discharges Total": "577",
+      "Total Days Total": "112174",
+      "Total Bed Days Available": "116800",
+      "SNF Bed Days Available": "116800",
+      "SNF Number of Beds": "320"
+    },
+    "335625": {
+      "Provider CCN": "335625",
+      "Fiscal Year Begin Date": "01/01/2024",
+      "Fiscal Year End Date": "12/31/2024",
+      "SNF Average Length of Stay Total": "163.43",
+      "SNF Admissions Total": "343",
+      "SNF Discharges Total": "658",
+      "Total Days Total": "107538",
+      "Total Bed Days Available": "117120",
+      "SNF Bed Days Available": "117120",
+      "SNF Number of Beds": "320"
+    },
+    "335411": {
+      "Provider CCN": "335411",
+      "Fiscal Year Begin Date": "01/01/2024",
+      "Fiscal Year End Date": "12/31/2024",
+      "SNF Average Length of Stay Total": "98.19",
+      "SNF Admissions Total": "918",
+      "SNF Discharges Total": "1011",
+      "Total Days Total": "99268",
+      "Total Bed Days Available": "111630",
+      "SNF Bed Days Available": "111630",
+      "SNF Number of Beds": "305"
+    },
+    "335710": {
+      "Provider CCN": "335710",
+      "Fiscal Year Begin Date": "01/01/2024",
+      "Fiscal Year End Date": "12/31/2024",
+      "SNF Average Length of Stay Total": "125.89",
+      "SNF Admissions Total": "380",
+      "SNF Discharges Total": "571",
+      "Total Days Total": "71881",
+      "Total Bed Days Available": "73200",
+      "SNF Bed Days Available": "73200",
+      "SNF Number of Beds": "200"
+    },
+    "335811": {
+      "Provider CCN": "335811",
+      "Fiscal Year Begin Date": "01/01/2024",
+      "Fiscal Year End Date": "12/31/2024",
+      "SNF Average Length of Stay Total": "294.28",
+      "SNF Admissions Total": "269",
+      "SNF Discharges Total": "339",
+      "Total Days Total": "99760",
+      "Total Bed Days Available": "102480",
+      "SNF Bed Days Available": "102480",
+      "SNF Number of Beds": "280"
+    },
+    "335560": {
+      "Provider CCN": "335560",
+      "Fiscal Year Begin Date": "01/01/2024",
+      "Fiscal Year End Date": "12/31/2024",
+      "SNF Average Length of Stay Total": "152.15",
+      "SNF Admissions Total": "461",
+      "SNF Discharges Total": "459",
+      "Total Days Total": "69839",
+      "Total Bed Days Available": "73200",
+      "SNF Bed Days Available": "73200",
+      "SNF Number of Beds": "200"
+    },
+    "335604": {
+      "Provider CCN": "335604",
+      "Fiscal Year Begin Date": "01/01/2024",
+      "Fiscal Year End Date": "12/31/2024",
+      "SNF Average Length of Stay Total": "291.56",
+      "SNF Admissions Total": "149",
+      "SNF Discharges Total": "144",
+      "Total Days Total": "41985",
+      "Total Bed Days Available": "43920",
+      "SNF Bed Days Available": "43920",
+      "SNF Number of Beds": "120"
+    },
+    "335245": {
+      "Provider CCN": "335245",
+      "Fiscal Year Begin Date": "01/01/2024",
+      "Fiscal Year End Date": "12/31/2024",
+      "SNF Average Length of Stay Total": "148.32",
+      "SNF Admissions Total": "284",
+      "SNF Discharges Total": "278",
+      "Total Days Total": "41234",
+      "Total Bed Days Available": "43554",
+      "SNF Bed Days Available": "43554",
+      "SNF Number of Beds": "119"
+    },
+    "335609": {
+      "Provider CCN": "335609",
+      "Fiscal Year Begin Date": "01/01/2024",
+      "Fiscal Year End Date": "12/31/2024",
+      "SNF Average Length of Stay Total": "211.19",
+      "SNF Admissions Total": "293",
+      "SNF Discharges Total": "497",
+      "Total Days Total": "104961",
+      "Total Bed Days Available": "107970",
+      "SNF Bed Days Available": "107970",
+      "SNF Number of Beds": "295"
+    },
+    "335174": {
+      "Provider CCN": "335174",
+      "Fiscal Year Begin Date": "01/01/2024",
+      "Fiscal Year End Date": "12/31/2024",
+      "SNF Average Length of Stay Total": "182.7",
+      "SNF Admissions Total": "690",
+      "SNF Discharges Total": "699",
+      "Total Days Total": "127710",
+      "Total Bed Days Available": "133224",
+      "SNF Bed Days Available": "133224",
+      "SNF Number of Beds": "364"
+    },
+    "335648": {
+      "Provider CCN": "335648",
+      "Fiscal Year Begin Date": "01/01/2024",
+      "Fiscal Year End Date": "12/31/2024",
+      "SNF Average Length of Stay Total": "72.89",
+      "SNF Admissions Total": "623",
+      "SNF Discharges Total": "1020",
+      "Total Days Total": "74351",
+      "Total Bed Days Available": "80520",
+      "SNF Bed Days Available": "80520",
+      "SNF Number of Beds": "220"
+    },
+    "335104": {
+      "Provider CCN": "335104",
+      "Fiscal Year Begin Date": "01/01/2024",
+      "Fiscal Year End Date": "12/31/2024",
+      "SNF Average Length of Stay Total": "154.37",
+      "SNF Admissions Total": "186",
+      "SNF Discharges Total": "171",
+      "Total Days Total": "26398",
+      "Total Bed Days Available": "28914",
+      "SNF Bed Days Available": "28914",
+      "SNF Number of Beds": "79"
+    },
+    "335328": {
+      "Provider CCN": "335328",
+      "Fiscal Year Begin Date": "01/01/2024",
+      "Fiscal Year End Date": "12/31/2024",
+      "SNF Average Length of Stay Total": "72.56",
+      "SNF Admissions Total": "1111",
+      "SNF Discharges Total": "1160",
+      "Total Days Total": "84171",
+      "Total Bed Days Available": "135420",
+      "SNF Bed Days Available": "135420",
+      "SNF Number of Beds": "370"
+    },
+    "335677": {
+      "Provider CCN": "335677",
+      "Fiscal Year Begin Date": "01/01/2024",
+      "Fiscal Year End Date": "12/31/2024",
+      "SNF Average Length of Stay Total": "87.97",
+      "SNF Admissions Total": "792",
+      "SNF Discharges Total": "799",
+      "Total Days Total": "70287",
+      "Total Bed Days Available": "73200",
+      "SNF Bed Days Available": "73200",
+      "SNF Number of Beds": "200"
+    },
+    "335826": {
+      "Provider CCN": "335826",
+      "Fiscal Year Begin Date": "01/01/2024",
+      "Fiscal Year End Date": "12/31/2024",
+      "SNF Average Length of Stay Total": "180.05",
+      "SNF Admissions Total": "520",
+      "SNF Discharges Total": "470",
+      "Total Days Total": "84625",
+      "Total Bed Days Available": "87840",
+      "SNF Bed Days Available": "87840",
+      "SNF Number of Beds": "240"
+    },
+    "335558": {
+      "Provider CCN": "335558",
+      "Fiscal Year Begin Date": "01/01/2024",
+      "Fiscal Year End Date": "12/31/2024",
+      "SNF Average Length of Stay Total": "89.31",
+      "SNF Admissions Total": "732",
+      "SNF Discharges Total": "804",
+      "Total Days Total": "71808",
+      "Total Bed Days Available": "73200",
+      "SNF Bed Days Available": "73200",
+      "SNF Number of Beds": "200"
+    },
+    "335847": {
+      "Provider CCN": "335847",
+      "Fiscal Year Begin Date": "01/01/2024",
+      "Fiscal Year End Date": "12/31/2024",
+      "SNF Average Length of Stay Total": "179.83",
+      "SNF Admissions Total": "529",
+      "SNF Discharges Total": "572",
+      "Total Days Total": "102862",
+      "Total Bed Days Available": "105408",
+      "SNF Bed Days Available": "105408",
+      "SNF Number of Beds": "288"
+    },
+    "335125": {
+      "Provider CCN": "335125",
+      "Fiscal Year Begin Date": "01/01/2024",
+      "Fiscal Year End Date": "12/31/2024",
+      "SNF Average Length of Stay Total": "164.05",
+      "SNF Admissions Total": "379",
+      "SNF Discharges Total": "402",
+      "Total Days Total": "65949",
+      "Total Bed Days Available": "68808",
+      "SNF Bed Days Available": "68808",
+      "SNF Number of Beds": "188"
+    }
+  },
+  "pac": {
+    "335070": {
+      "PRVDR_ID": "335070",
+      "YEAR": "2024",
+      "YEAR_TYPE": "FY",
+      "STATE": "NY",
+      "SMRY_CTGRY": "PROVIDER",
+      "SRVC_CTGRY": "SNF",
+      "TOT_EPSD_STAY_CNT": "153",
+      "TOT_SRVC_DAYS": "6612"
+    },
+    "335104": {
+      "PRVDR_ID": "335104",
+      "YEAR": "2024",
+      "YEAR_TYPE": "FY",
+      "STATE": "NY",
+      "SMRY_CTGRY": "PROVIDER",
+      "SRVC_CTGRY": "SNF",
+      "TOT_EPSD_STAY_CNT": "106",
+      "TOT_SRVC_DAYS": "4927"
+    },
+    "335125": {
+      "PRVDR_ID": "335125",
+      "YEAR": "2024",
+      "YEAR_TYPE": "FY",
+      "STATE": "NY",
+      "SMRY_CTGRY": "PROVIDER",
+      "SRVC_CTGRY": "SNF",
+      "TOT_EPSD_STAY_CNT": "231",
+      "TOT_SRVC_DAYS": "10286"
+    },
+    "335131": {
+      "PRVDR_ID": "335131",
+      "YEAR": "2024",
+      "YEAR_TYPE": "FY",
+      "STATE": "NY",
+      "SMRY_CTGRY": "PROVIDER",
+      "SRVC_CTGRY": "SNF",
+      "TOT_EPSD_STAY_CNT": "107",
+      "TOT_SRVC_DAYS": "5736"
+    },
+    "335163": {
+      "PRVDR_ID": "335163",
+      "YEAR": "2024",
+      "YEAR_TYPE": "FY",
+      "STATE": "NY",
+      "SMRY_CTGRY": "PROVIDER",
+      "SRVC_CTGRY": "SNF",
+      "TOT_EPSD_STAY_CNT": "192",
+      "TOT_SRVC_DAYS": "9549"
+    },
+    "335174": {
+      "PRVDR_ID": "335174",
+      "YEAR": "2024",
+      "YEAR_TYPE": "FY",
+      "STATE": "NY",
+      "SMRY_CTGRY": "PROVIDER",
+      "SRVC_CTGRY": "SNF",
+      "TOT_EPSD_STAY_CNT": "258",
+      "TOT_SRVC_DAYS": "9824"
+    },
+    "335178": {
+      "PRVDR_ID": "335178",
+      "YEAR": "2024",
+      "YEAR_TYPE": "FY",
+      "STATE": "NY",
+      "SMRY_CTGRY": "PROVIDER",
+      "SRVC_CTGRY": "SNF",
+      "TOT_EPSD_STAY_CNT": "450",
+      "TOT_SRVC_DAYS": "19590"
+    },
+    "335245": {
+      "PRVDR_ID": "335245",
+      "YEAR": "2024",
+      "YEAR_TYPE": "FY",
+      "STATE": "NY",
+      "SMRY_CTGRY": "PROVIDER",
+      "SRVC_CTGRY": "SNF",
+      "TOT_EPSD_STAY_CNT": "103",
+      "TOT_SRVC_DAYS": "5107"
+    },
+    "335288": {
+      "PRVDR_ID": "335288",
+      "YEAR": "2024",
+      "YEAR_TYPE": "FY",
+      "STATE": "NY",
+      "SMRY_CTGRY": "PROVIDER",
+      "SRVC_CTGRY": "SNF",
+      "TOT_EPSD_STAY_CNT": "770",
+      "TOT_SRVC_DAYS": "26148"
+    },
+    "335290": {
+      "PRVDR_ID": "335290",
+      "YEAR": "2024",
+      "YEAR_TYPE": "FY",
+      "STATE": "NY",
+      "SMRY_CTGRY": "PROVIDER",
+      "SRVC_CTGRY": "SNF",
+      "TOT_EPSD_STAY_CNT": "419",
+      "TOT_SRVC_DAYS": "18875"
+    },
+    "335328": {
+      "PRVDR_ID": "335328",
+      "YEAR": "2024",
+      "YEAR_TYPE": "FY",
+      "STATE": "NY",
+      "SMRY_CTGRY": "PROVIDER",
+      "SRVC_CTGRY": "SNF",
+      "TOT_EPSD_STAY_CNT": "612",
+      "TOT_SRVC_DAYS": "21819"
+    },
+    "335381": {
+      "PRVDR_ID": "335381",
+      "YEAR": "2024",
+      "YEAR_TYPE": "FY",
+      "STATE": "NY",
+      "SMRY_CTGRY": "PROVIDER",
+      "SRVC_CTGRY": "SNF",
+      "TOT_EPSD_STAY_CNT": "100",
+      "TOT_SRVC_DAYS": "3583"
+    },
+    "335411": {
+      "PRVDR_ID": "335411",
+      "YEAR": "2024",
+      "YEAR_TYPE": "FY",
+      "STATE": "NY",
+      "SMRY_CTGRY": "PROVIDER",
+      "SRVC_CTGRY": "SNF",
+      "TOT_EPSD_STAY_CNT": "415",
+      "TOT_SRVC_DAYS": "13785"
+    },
+    "335470": {
+      "PRVDR_ID": "335470",
+      "YEAR": "2024",
+      "YEAR_TYPE": "FY",
+      "STATE": "NY",
+      "SMRY_CTGRY": "PROVIDER",
+      "SRVC_CTGRY": "SNF",
+      "TOT_EPSD_STAY_CNT": "1317",
+      "TOT_SRVC_DAYS": "51940"
+    },
+    "335513": {
+      "PRVDR_ID": "335513",
+      "YEAR": "2024",
+      "YEAR_TYPE": "FY",
+      "STATE": "NY",
+      "SMRY_CTGRY": "PROVIDER",
+      "SRVC_CTGRY": "SNF",
+      "TOT_EPSD_STAY_CNT": "484",
+      "TOT_SRVC_DAYS": "20170"
+    },
+    "335516": {
+      "PRVDR_ID": "335516",
+      "YEAR": "2024",
+      "YEAR_TYPE": "FY",
+      "STATE": "NY",
+      "SMRY_CTGRY": "PROVIDER",
+      "SRVC_CTGRY": "SNF",
+      "TOT_EPSD_STAY_CNT": "471",
+      "TOT_SRVC_DAYS": "21197"
+    },
+    "335523": {
+      "PRVDR_ID": "335523",
+      "YEAR": "2024",
+      "YEAR_TYPE": "FY",
+      "STATE": "NY",
+      "SMRY_CTGRY": "PROVIDER",
+      "SRVC_CTGRY": "SNF",
+      "TOT_EPSD_STAY_CNT": "281",
+      "TOT_SRVC_DAYS": "8879"
+    },
+    "335537": {
+      "PRVDR_ID": "335537",
+      "YEAR": "2024",
+      "YEAR_TYPE": "FY",
+      "STATE": "NY",
+      "SMRY_CTGRY": "PROVIDER",
+      "SRVC_CTGRY": "SNF",
+      "TOT_EPSD_STAY_CNT": "64",
+      "TOT_SRVC_DAYS": "2358"
+    },
+    "335538": {
+      "PRVDR_ID": "335538",
+      "YEAR": "2024",
+      "YEAR_TYPE": "FY",
+      "STATE": "NY",
+      "SMRY_CTGRY": "PROVIDER",
+      "SRVC_CTGRY": "SNF",
+      "TOT_EPSD_STAY_CNT": "88",
+      "TOT_SRVC_DAYS": "4307"
+    },
+    "335545": {
+      "PRVDR_ID": "335545",
+      "YEAR": "2024",
+      "YEAR_TYPE": "FY",
+      "STATE": "NY",
+      "SMRY_CTGRY": "PROVIDER",
+      "SRVC_CTGRY": "SNF",
+      "TOT_EPSD_STAY_CNT": "466",
+      "TOT_SRVC_DAYS": "21034"
+    },
+    "335558": {
+      "PRVDR_ID": "335558",
+      "YEAR": "2024",
+      "YEAR_TYPE": "FY",
+      "STATE": "NY",
+      "SMRY_CTGRY": "PROVIDER",
+      "SRVC_CTGRY": "SNF",
+      "TOT_EPSD_STAY_CNT": "680",
+      "TOT_SRVC_DAYS": "29671"
+    },
+    "335560": {
+      "PRVDR_ID": "335560",
+      "YEAR": "2024",
+      "YEAR_TYPE": "FY",
+      "STATE": "NY",
+      "SMRY_CTGRY": "PROVIDER",
+      "SRVC_CTGRY": "SNF",
+      "TOT_EPSD_STAY_CNT": "283",
+      "TOT_SRVC_DAYS": "12097"
+    },
+    "335604": {
+      "PRVDR_ID": "335604",
+      "YEAR": "2024",
+      "YEAR_TYPE": "FY",
+      "STATE": "NY",
+      "SMRY_CTGRY": "PROVIDER",
+      "SRVC_CTGRY": "SNF",
+      "TOT_EPSD_STAY_CNT": "50",
+      "TOT_SRVC_DAYS": "2149"
+    },
+    "335609": {
+      "PRVDR_ID": "335609",
+      "YEAR": "2024",
+      "YEAR_TYPE": "FY",
+      "STATE": "NY",
+      "SMRY_CTGRY": "PROVIDER",
+      "SRVC_CTGRY": "SNF",
+      "TOT_EPSD_STAY_CNT": "369",
+      "TOT_SRVC_DAYS": "19052"
+    },
+    "335625": {
+      "PRVDR_ID": "335625",
+      "YEAR": "2024",
+      "YEAR_TYPE": "FY",
+      "STATE": "NY",
+      "SMRY_CTGRY": "PROVIDER",
+      "SRVC_CTGRY": "SNF",
+      "TOT_EPSD_STAY_CNT": "358",
+      "TOT_SRVC_DAYS": "14413"
+    },
+    "335626": {
+      "PRVDR_ID": "335626",
+      "YEAR": "2024",
+      "YEAR_TYPE": "FY",
+      "STATE": "NY",
+      "SMRY_CTGRY": "PROVIDER",
+      "SRVC_CTGRY": "SNF",
+      "TOT_EPSD_STAY_CNT": "320",
+      "TOT_SRVC_DAYS": "14756"
+    },
+    "335637": {
+      "PRVDR_ID": "335637",
+      "YEAR": "2024",
+      "YEAR_TYPE": "FY",
+      "STATE": "NY",
+      "SMRY_CTGRY": "PROVIDER",
+      "SRVC_CTGRY": "SNF",
+      "TOT_EPSD_STAY_CNT": "268",
+      "TOT_SRVC_DAYS": "12486"
+    },
+    "335648": {
+      "PRVDR_ID": "335648",
+      "YEAR": "2024",
+      "YEAR_TYPE": "FY",
+      "STATE": "NY",
+      "SMRY_CTGRY": "PROVIDER",
+      "SRVC_CTGRY": "SNF",
+      "TOT_EPSD_STAY_CNT": "686",
+      "TOT_SRVC_DAYS": "25970"
+    },
+    "335653": {
+      "PRVDR_ID": "335653",
+      "YEAR": "2024",
+      "YEAR_TYPE": "FY",
+      "STATE": "NY",
+      "SMRY_CTGRY": "PROVIDER",
+      "SRVC_CTGRY": "SNF",
+      "TOT_EPSD_STAY_CNT": "923",
+      "TOT_SRVC_DAYS": "29458"
+    },
+    "335656": {
+      "PRVDR_ID": "335656",
+      "YEAR": "2024",
+      "YEAR_TYPE": "FY",
+      "STATE": "NY",
+      "SMRY_CTGRY": "PROVIDER",
+      "SRVC_CTGRY": "SNF",
+      "TOT_EPSD_STAY_CNT": "834",
+      "TOT_SRVC_DAYS": "31394"
+    },
+    "335673": {
+      "PRVDR_ID": "335673",
+      "YEAR": "2024",
+      "YEAR_TYPE": "FY",
+      "STATE": "NY",
+      "SMRY_CTGRY": "PROVIDER",
+      "SRVC_CTGRY": "SNF",
+      "TOT_EPSD_STAY_CNT": "344",
+      "TOT_SRVC_DAYS": "15264"
+    },
+    "335677": {
+      "PRVDR_ID": "335677",
+      "YEAR": "2024",
+      "YEAR_TYPE": "FY",
+      "STATE": "NY",
+      "SMRY_CTGRY": "PROVIDER",
+      "SRVC_CTGRY": "SNF",
+      "TOT_EPSD_STAY_CNT": "632",
+      "TOT_SRVC_DAYS": "19357"
+    },
+    "335703": {
+      "PRVDR_ID": "335703",
+      "YEAR": "2024",
+      "YEAR_TYPE": "FY",
+      "STATE": "NY",
+      "SMRY_CTGRY": "PROVIDER",
+      "SRVC_CTGRY": "SNF",
+      "TOT_EPSD_STAY_CNT": "256",
+      "TOT_SRVC_DAYS": "11109"
+    },
+    "335710": {
+      "PRVDR_ID": "335710",
+      "YEAR": "2024",
+      "YEAR_TYPE": "FY",
+      "STATE": "NY",
+      "SMRY_CTGRY": "PROVIDER",
+      "SRVC_CTGRY": "SNF",
+      "TOT_EPSD_STAY_CNT": "523",
+      "TOT_SRVC_DAYS": "25734"
+    },
+    "335720": {
+      "PRVDR_ID": "335720",
+      "YEAR": "2024",
+      "YEAR_TYPE": "FY",
+      "STATE": "NY",
+      "SMRY_CTGRY": "PROVIDER",
+      "SRVC_CTGRY": "SNF",
+      "TOT_EPSD_STAY_CNT": "517",
+      "TOT_SRVC_DAYS": "25217"
+    },
+    "335748": {
+      "PRVDR_ID": "335748",
+      "YEAR": "2024",
+      "YEAR_TYPE": "FY",
+      "STATE": "NY",
+      "SMRY_CTGRY": "PROVIDER",
+      "SRVC_CTGRY": "SNF",
+      "TOT_EPSD_STAY_CNT": "162",
+      "TOT_SRVC_DAYS": "6179"
+    },
+    "335805": {
+      "PRVDR_ID": "335805",
+      "YEAR": "2024",
+      "YEAR_TYPE": "FY",
+      "STATE": "NY",
+      "SMRY_CTGRY": "PROVIDER",
+      "SRVC_CTGRY": "SNF",
+      "TOT_EPSD_STAY_CNT": "104",
+      "TOT_SRVC_DAYS": "4085"
+    },
+    "335811": {
+      "PRVDR_ID": "335811",
+      "YEAR": "2024",
+      "YEAR_TYPE": "FY",
+      "STATE": "NY",
+      "SMRY_CTGRY": "PROVIDER",
+      "SRVC_CTGRY": "SNF",
+      "TOT_EPSD_STAY_CNT": "312",
+      "TOT_SRVC_DAYS": "15913"
+    },
+    "335826": {
+      "PRVDR_ID": "335826",
+      "YEAR": "2024",
+      "YEAR_TYPE": "FY",
+      "STATE": "NY",
+      "SMRY_CTGRY": "PROVIDER",
+      "SRVC_CTGRY": "SNF",
+      "TOT_EPSD_STAY_CNT": "313",
+      "TOT_SRVC_DAYS": "14203"
+    },
+    "335847": {
+      "PRVDR_ID": "335847",
+      "YEAR": "2024",
+      "YEAR_TYPE": "FY",
+      "STATE": "NY",
+      "SMRY_CTGRY": "PROVIDER",
+      "SRVC_CTGRY": "SNF",
+      "TOT_EPSD_STAY_CNT": "352",
+      "TOT_SRVC_DAYS": "15182"
+    }
+  },
+  "pos": {
+    "335070": {
+      "PRVDR_NUM": "335070",
+      "CRTFD_BED_CNT": "240",
+      "BED_CNT": "240",
+      "STATE_CD": "NY",
+      "PRVDR_CTGRY_CD": "02"
+    },
+    "335104": {
+      "PRVDR_NUM": "335104",
+      "CRTFD_BED_CNT": "79",
+      "BED_CNT": "79",
+      "STATE_CD": "NY",
+      "PRVDR_CTGRY_CD": "02"
+    },
+    "335125": {
+      "PRVDR_NUM": "335125",
+      "CRTFD_BED_CNT": "188",
+      "BED_CNT": "188",
+      "STATE_CD": "NY",
+      "PRVDR_CTGRY_CD": "02"
+    },
+    "335131": {
+      "PRVDR_NUM": "335131",
+      "CRTFD_BED_CNT": "148",
+      "BED_CNT": "148",
+      "STATE_CD": "NY",
+      "PRVDR_CTGRY_CD": "02"
+    },
+    "335163": {
+      "PRVDR_NUM": "335163",
+      "CRTFD_BED_CNT": "235",
+      "BED_CNT": "235",
+      "STATE_CD": "NY",
+      "PRVDR_CTGRY_CD": "02"
+    },
+    "335174": {
+      "PRVDR_NUM": "335174",
+      "CRTFD_BED_CNT": "364",
+      "BED_CNT": "364",
+      "STATE_CD": "NY",
+      "PRVDR_CTGRY_CD": "02"
+    },
+    "335178": {
+      "PRVDR_NUM": "335178",
+      "CRTFD_BED_CNT": "281",
+      "BED_CNT": "281",
+      "STATE_CD": "NY",
+      "PRVDR_CTGRY_CD": "02"
+    },
+    "335245": {
+      "PRVDR_NUM": "335245",
+      "CRTFD_BED_CNT": "119",
+      "BED_CNT": "119",
+      "STATE_CD": "NY",
+      "PRVDR_CTGRY_CD": "02"
+    },
+    "335288": {
+      "PRVDR_NUM": "335288",
+      "CRTFD_BED_CNT": "320",
+      "BED_CNT": "320",
+      "STATE_CD": "NY",
+      "PRVDR_CTGRY_CD": "02"
+    },
+    "335290": {
+      "PRVDR_NUM": "335290",
+      "CRTFD_BED_CNT": "189",
+      "BED_CNT": "189",
+      "STATE_CD": "NY",
+      "PRVDR_CTGRY_CD": "02"
+    },
+    "335328": {
+      "PRVDR_NUM": "335328",
+      "CRTFD_BED_CNT": "240",
+      "BED_CNT": "240",
+      "STATE_CD": "NY",
+      "PRVDR_CTGRY_CD": "02"
+    },
+    "335381": {
+      "PRVDR_NUM": "335381",
+      "CRTFD_BED_CNT": "448",
+      "BED_CNT": "448",
+      "STATE_CD": "NY",
+      "PRVDR_CTGRY_CD": "02"
+    },
+    "335411": {
+      "PRVDR_NUM": "335411",
+      "CRTFD_BED_CNT": "320",
+      "BED_CNT": "320",
+      "STATE_CD": "NY",
+      "PRVDR_CTGRY_CD": "02"
+    },
+    "335470": {
+      "PRVDR_NUM": "335470",
+      "CRTFD_BED_CNT": "510",
+      "BED_CNT": "510",
+      "STATE_CD": "NY",
+      "PRVDR_CTGRY_CD": "02"
+    },
+    "335513": {
+      "PRVDR_NUM": "335513",
+      "CRTFD_BED_CNT": "360",
+      "BED_CNT": "360",
+      "STATE_CD": "NY",
+      "PRVDR_CTGRY_CD": "02"
+    },
+    "335516": {
+      "PRVDR_NUM": "335516",
+      "CRTFD_BED_CNT": "400",
+      "BED_CNT": "400",
+      "STATE_CD": "NY",
+      "PRVDR_CTGRY_CD": "02"
+    },
+    "335523": {
+      "PRVDR_NUM": "335523",
+      "CRTFD_BED_CNT": "135",
+      "BED_CNT": "135",
+      "STATE_CD": "NY",
+      "PRVDR_CTGRY_CD": "02"
+    },
+    "335537": {
+      "PRVDR_NUM": "335537",
+      "CRTFD_BED_CNT": "538",
+      "BED_CNT": "538",
+      "STATE_CD": "NY",
+      "PRVDR_CTGRY_CD": "02"
+    },
+    "335538": {
+      "PRVDR_NUM": "335538",
+      "CRTFD_BED_CNT": "140",
+      "BED_CNT": "140",
+      "STATE_CD": "NY",
+      "PRVDR_CTGRY_CD": "02"
+    },
+    "335545": {
+      "PRVDR_NUM": "335545",
+      "CRTFD_BED_CNT": "271",
+      "BED_CNT": "271",
+      "STATE_CD": "NY",
+      "PRVDR_CTGRY_CD": "02"
+    },
+    "335558": {
+      "PRVDR_NUM": "335558",
+      "CRTFD_BED_CNT": "200",
+      "BED_CNT": "200",
+      "STATE_CD": "NY",
+      "PRVDR_CTGRY_CD": "02"
+    },
+    "335560": {
+      "PRVDR_NUM": "335560",
+      "CRTFD_BED_CNT": "200",
+      "BED_CNT": "200",
+      "STATE_CD": "NY",
+      "PRVDR_CTGRY_CD": "02"
+    },
+    "335604": {
+      "PRVDR_NUM": "335604",
+      "CRTFD_BED_CNT": "120",
+      "BED_CNT": "120",
+      "STATE_CD": "NY",
+      "PRVDR_CTGRY_CD": "02"
+    },
+    "335609": {
+      "PRVDR_NUM": "335609",
+      "CRTFD_BED_CNT": "295",
+      "BED_CNT": "295",
+      "STATE_CD": "NY",
+      "PRVDR_CTGRY_CD": "02"
+    },
+    "335625": {
+      "PRVDR_NUM": "335625",
+      "CRTFD_BED_CNT": "320",
+      "BED_CNT": "320",
+      "STATE_CD": "NY",
+      "PRVDR_CTGRY_CD": "02"
+    },
+    "335626": {
+      "PRVDR_NUM": "335626",
+      "CRTFD_BED_CNT": "200",
+      "BED_CNT": "200",
+      "STATE_CD": "NY",
+      "PRVDR_CTGRY_CD": "02"
+    },
+    "335637": {
+      "PRVDR_NUM": "335637",
+      "CRTFD_BED_CNT": "140",
+      "BED_CNT": "140",
+      "STATE_CD": "NY",
+      "PRVDR_CTGRY_CD": "02"
+    },
+    "335648": {
+      "PRVDR_NUM": "335648",
+      "CRTFD_BED_CNT": "200",
+      "BED_CNT": "200",
+      "STATE_CD": "NY",
+      "PRVDR_CTGRY_CD": "02"
+    },
+    "335653": {
+      "PRVDR_NUM": "335653",
+      "CRTFD_BED_CNT": "436",
+      "BED_CNT": "436",
+      "STATE_CD": "NY",
+      "PRVDR_CTGRY_CD": "02"
+    },
+    "335656": {
+      "PRVDR_NUM": "335656",
+      "CRTFD_BED_CNT": "240",
+      "BED_CNT": "240",
+      "STATE_CD": "NY",
+      "PRVDR_CTGRY_CD": "02"
+    },
+    "335673": {
+      "PRVDR_NUM": "335673",
+      "CRTFD_BED_CNT": "270",
+      "BED_CNT": "270",
+      "STATE_CD": "NY",
+      "PRVDR_CTGRY_CD": "02"
+    },
+    "335677": {
+      "PRVDR_NUM": "335677",
+      "CRTFD_BED_CNT": "200",
+      "BED_CNT": "200",
+      "STATE_CD": "NY",
+      "PRVDR_CTGRY_CD": "02"
+    },
+    "335703": {
+      "PRVDR_NUM": "335703",
+      "CRTFD_BED_CNT": "225",
+      "BED_CNT": "225",
+      "STATE_CD": "NY",
+      "PRVDR_CTGRY_CD": "02"
+    },
+    "335710": {
+      "PRVDR_NUM": "335710",
+      "CRTFD_BED_CNT": "200",
+      "BED_CNT": "200",
+      "STATE_CD": "NY",
+      "PRVDR_CTGRY_CD": "02"
+    },
+    "335720": {
+      "PRVDR_NUM": "335720",
+      "CRTFD_BED_CNT": "380",
+      "BED_CNT": "380",
+      "STATE_CD": "NY",
+      "PRVDR_CTGRY_CD": "02"
+    },
+    "335748": {
+      "PRVDR_NUM": "335748",
+      "CRTFD_BED_CNT": "200",
+      "BED_CNT": "200",
+      "STATE_CD": "NY",
+      "PRVDR_CTGRY_CD": "02"
+    },
+    "335805": {
+      "PRVDR_NUM": "335805",
+      "CRTFD_BED_CNT": "320",
+      "BED_CNT": "320",
+      "STATE_CD": "NY",
+      "PRVDR_CTGRY_CD": "02"
+    },
+    "335811": {
+      "PRVDR_NUM": "335811",
+      "CRTFD_BED_CNT": "280",
+      "BED_CNT": "280",
+      "STATE_CD": "NY",
+      "PRVDR_CTGRY_CD": "02"
+    },
+    "335826": {
+      "PRVDR_NUM": "335826",
+      "CRTFD_BED_CNT": "240",
+      "BED_CNT": "240",
+      "STATE_CD": "NY",
+      "PRVDR_CTGRY_CD": "02"
+    },
+    "335847": {
+      "PRVDR_NUM": "335847",
+      "CRTFD_BED_CNT": "288",
+      "BED_CNT": "288",
+      "STATE_CD": "NY",
+      "PRVDR_CTGRY_CD": "02"
+    }
+  }
+}
